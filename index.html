@@ -3,436 +3,497 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Human Design Reading — Anne Siebenkees</title>
-<meta name="description" content="Dein persönliches Human Design Reading — eine tiefe, individuelle Landkarte deiner Energie. 50+ Seiten, von Hand für dich erstellt.">
+<title>Human Design Readings · Anne Siebenkees</title>
+<meta name="description" content="Persönliche Human Design Readings von Anne Siebenkees: für dich, für dein Kind und für eure ganze Familie. Von Hand erstellt, als PDF zum Behalten.">
+<!--
+  Fassung 11.12.2026: neuer Look wie die Mentoring-Seite (Puderrosa, Schwarz, Schokobraun, Butter, Milchglas).
+  Preise, Shopify-Varianten-IDs und Warenkorb-Skript unverändert. Alte Fassung: _sicherung-2026-12-11/index.html
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:'Bagel';src:url(assets/fonts/bagel.ttf) format('truetype');font-display:swap;}
-@font-face{font-family:'Nunito';src:url(assets/fonts/nunito.woff2) format('woff2');font-weight:200 1000;font-display:swap;}
-@font-face{font-family:'Gochi';src:url(assets/fonts/gochi.ttf) format('truetype');font-display:swap;}
-:root{
-  --warmweiss:#fbf4ef; --creme:#f6dde2; --creme2:#f9e8ec; --gelb:#f6df98; --rosa:#e8a5b1; --rosa-tief:#9e2f3e;
-  --tinte:#2b1a1f; --leise:#7a6268; --linie:#f0d6dc; --weiss:#ffffff;
-}
-*{margin:0;padding:0;box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-body{ font-family:'Nunito',system-ui,sans-serif; color:var(--tinte); background:var(--warmweiss); line-height:1.65; font-size:16.5px; }
-h1,h2,h3,h4{ font-family:'Bagel',Georgia,serif; font-weight:400; letter-spacing:0; line-height:1.12; color:var(--rosa-tief); }
-em,.script{ font-family:'Gochi',cursive; font-style:normal; font-size:1.08em; color:var(--rosa-tief); }
-.wrap{ max-width:1080px; margin:0 auto; padding:0 20px; }
-.narrow{ max-width:760px; margin:0 auto; }
-strong{ font-weight:600; color:var(--tinte); }
-a{ color:inherit; }
-/* Kopf */
-header{ position:sticky; top:0; z-index:50; background:rgba(251,244,239,.95); backdrop-filter:blur(8px); border-bottom:1px solid var(--linie); }
-.hd{ display:flex; align-items:center; justify-content:space-between; height:62px; }
-.logo{ font-family:'Bagel',serif; font-size:23px; }
-.logo span{ color:var(--rosa-tief); }
-.btn{ display:inline-block; background:var(--gelb); color:var(--tinte); padding:13px 26px; border-radius:40px; text-decoration:none; font-weight:600; font-size:15px; transition:transform .15s; border:none; cursor:pointer; }
-.btn:hover{ transform:translateY(-2px); }
-.btn.outline{ background:transparent; color:var(--tinte); border:1.5px solid var(--tinte); }
-.btn.outline:hover{ background:var(--creme2); }
-.hd .btn{ padding:9px 18px; font-size:14px; }
-.hd-cta{ display:none; }
-@media(min-width:680px){ .hd-cta{ display:inline-block; } }
-/* Hero */
-.hero{ position:relative; overflow:hidden; text-align:center; padding:40px 0 70px; background:linear-gradient(180deg,#e8a5b1 0%,#f6dde2 55%,#fbf4ef 100%); }
-.hero-foto{ display:block; width:170px; height:170px; border-radius:50%; object-fit:cover; margin:0 auto 22px; border:6px solid #f6df98; box-shadow:0 0 0 6px #9e2f3e, 0 14px 30px rgba(158,47,62,.25); }
-.hero::after{ content:""; position:absolute; left:50%; bottom:-180px; width:560px; height:360px; transform:translateX(-50%); background:radial-gradient(closest-side, rgba(246,223,152,.5), rgba(232,165,177,.25) 55%, transparent); filter:blur(10px); pointer-events:none; }
-.hero .wrap{ position:relative; z-index:1; background:#fbf4ef; box-shadow:0 10px 40px rgba(158,47,62,.18); border-radius:18px; padding:36px 22px 32px; max-width:720px; }
-.hero .orn{ display:none; }
-.hero .eyebrow{ text-transform:uppercase; letter-spacing:.22em; font-size:11.5px; font-weight:600; color:var(--leise); margin-bottom:18px; }
-.hero h1{ font-size:46px; margin-bottom:8px; }
-.hero h1 .script{ font-size:inherit; }
-.schlaufe{ display:block; width:220px; height:auto; margin:4px auto 18px; }
-.hero p.sub{ font-size:18px; color:var(--leise); max-width:30em; margin:0 auto 28px; }
-.hero .btn{ font-size:16px; padding:16px 34px; }
-.hero .micro{ margin-top:16px; font-size:13px; color:var(--leise); }
-@media(min-width:680px){ .hero h1{ font-size:68px; } }
-/* Abschnitte */
-.pad{ padding:76px 0; }
-.sec-sand{ background:var(--creme2); }
-.eyebrow2{ text-transform:uppercase; letter-spacing:.22em; font-size:11.5px; font-weight:600; color:var(--leise); text-align:center; margin-bottom:12px; }
-h2.sec{ text-align:center; font-size:36px; margin-bottom:14px; }
-@media(min-width:680px){ h2.sec{ font-size:50px; } }
-.lead{ text-align:center; color:var(--leise); font-size:18px; max-width:34em; margin:0 auto 40px; }
-.pain-grid{ display:grid; gap:14px; grid-template-columns:1fr; max-width:680px; margin:0 auto; }
-@media(min-width:680px){ .pain-grid{ grid-template-columns:1fr 1fr; } }
-.pain{ background:var(--weiss); border-radius:14px; padding:20px 22px; font-family:'Nunito',sans-serif; font-weight:700; font-size:19px; line-height:1.4; color:var(--tinte); }
-.pain::before{ content:'„'; color:var(--rosa-tief); }
-.turn{ text-align:center; margin-top:40px; font-family:'Bagel',serif; font-size:26px; line-height:1.25; color:var(--rosa-tief); }
-.two{ display:grid; gap:40px; grid-template-columns:1fr; align-items:center; }
-@media(min-width:820px){ .two{ grid-template-columns:1fr 1fr; gap:60px; } }
-.two h2{ font-size:38px; margin-bottom:16px; }
-.two p{ margin-bottom:14px; }
-.inside-grid{ display:grid; gap:20px 30px; grid-template-columns:1fr; max-width:840px; margin:0 auto; }
-@media(min-width:680px){ .inside-grid{ grid-template-columns:1fr 1fr; } }
-.feat{ display:flex; gap:14px; align-items:flex-start; }
-.feat .ic{ flex:none; width:10px; height:10px; border-radius:50%; background:var(--gelb); margin-top:9px; font-size:0; }
-.feat h4{ font-size:22px; margin-bottom:2px; }
-.feat p{ font-size:15px; color:var(--leise); }
-/* Pakete */
-.pkgs{ display:grid; gap:22px; grid-template-columns:1fr; max-width:1000px; margin:0 auto; }
-@media(min-width:820px){ .pkgs{ grid-template-columns:repeat(3,1fr); } }
-.pkg{ background:var(--weiss); border-radius:16px; padding:30px 26px; display:flex; flex-direction:column; position:relative; }
-.pkg.feature{ border:2px solid var(--rosa); }
-.pkg .tag{ position:absolute; top:-13px; left:26px; background:var(--gelb); color:var(--tinte); font-size:11px; letter-spacing:.14em; text-transform:uppercase; padding:5px 12px; border-radius:20px; font-weight:600; }
-.pkg h3{ font-size:30px; margin-bottom:2px; }
-.pkg .ptag{ font-size:14px; color:var(--leise); margin-bottom:16px; }
-.pkg .price{ font-family:'Bagel',serif; font-size:46px; line-height:1; margin-bottom:6px; }
-.pkg .pages{ font-size:12px; color:var(--leise); font-weight:600; letter-spacing:.12em; text-transform:uppercase; margin-bottom:20px; }
-.pkg ul{ list-style:none; margin-bottom:24px; }
-.pkg li{ position:relative; padding-left:20px; margin-bottom:9px; font-size:15px; }
-.pkg li::before{ content:''; position:absolute; left:0; top:9px; width:8px; height:8px; border-radius:50%; background:var(--gelb); }
-.pkg .btn{ margin-top:auto; text-align:center; }
-.pkgs.klein{ margin-top:22px; }
-.pkg.mini{ padding:22px; }
-.pkg.mini h3{ font-size:25px; }
-.pkg.mini .price{ font-size:36px; }
-.pkg .voraus{ font-size:13px; color:var(--leise); margin:0 0 14px; font-style:italic; }
-.pkg .mehr{ display:block; text-align:center; margin-top:12px; font-size:14px; color:var(--tinte); text-decoration:underline; text-decoration-color:var(--rosa); text-underline-offset:4px; }
-.pakete{ max-width:1000px; margin:56px auto 0; }
-.pakete .liste{ display:grid; gap:14px; grid-template-columns:1fr; }
-@media(min-width:820px){ .pakete .liste{ grid-template-columns:1fr 1fr; } }
-.paket{ background:var(--weiss); border-radius:16px; padding:20px 22px; display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
-.paket.top{ border:2px solid var(--rosa); }
-.paket h4{ font-size:24px; margin-bottom:2px; }
-.paket .drin{ font-size:13.5px; color:var(--leise); }
-.paket .rechts{ text-align:right; display:flex; align-items:center; gap:14px; }
-.paket .p{ font-family:'Bagel',serif; font-size:34px; line-height:1; }
-.paket .statt{ font-size:13px; color:var(--leise); text-decoration:line-through; display:block; }
-.paket .btn{ padding:10px 18px; font-size:14px; }
-.unterh{ text-align:center; font-family:'Bagel',serif; font-size:38px; margin:64px 0 6px; }
-/* Deep Dive */
-.deep{ max-width:1000px; margin:56px auto 0; background:var(--gelb) url(assets/streifen-anne-gelb.svg) center/cover no-repeat; border-radius:22px; padding:16px; }
-.deep .innen{ background:var(--warmweiss); border-radius:16px; padding:34px 28px; display:grid; gap:24px; grid-template-columns:1fr; }
-@media(min-width:820px){ .deep .innen{ grid-template-columns:1.1fr 1fr; padding:44px; } }
-.deep .kicker{ text-transform:uppercase; letter-spacing:.2em; font-size:11.5px; font-weight:600; color:var(--leise); margin-bottom:10px; }
-.deep h3{ font-size:42px; margin-bottom:10px; }
-.deep .price{ font-family:'Bagel',serif; font-size:44px; line-height:1; margin:14px 0 4px; }
-.deep ul{ list-style:none; }
-.deep li{ position:relative; padding-left:22px; margin-bottom:12px; }
-.deep li::before{ content:''; position:absolute; left:0; top:10px; width:10px; height:2px; background:var(--rosa); }
-/* Schritte, Über mich, FAQ */
-.steps{ display:grid; gap:28px; grid-template-columns:1fr; max-width:880px; margin:0 auto; }
-@media(min-width:680px){ .steps{ grid-template-columns:repeat(3,1fr); } }
-.step{ text-align:center; }
-.step .n{ font-family:'Bagel',serif; font-style:normal; font-size:58px; color:var(--rosa-tief); line-height:1; margin-bottom:8px; }
-.step h4{ font-size:24px; margin-bottom:6px; }
-.step p{ font-size:15px; color:var(--leise); }
-.sample{ text-align:center; }
-.sample .box{ background:var(--warmweiss); border:2px solid var(--rosa); border-radius:16px; padding:40px 28px; }
-.sample .q{ font-family:'Nunito',sans-serif; font-weight:700; font-size:22px; line-height:1.4; }
-.sample .qs{ color:var(--leise); font-size:11px; letter-spacing:.2em; text-transform:uppercase; margin-bottom:14px; font-weight:600; }
-.about{ display:grid; gap:34px; grid-template-columns:1fr; align-items:center; max-width:860px; margin:0 auto; }
-@media(min-width:680px){ .about{ grid-template-columns:auto 1fr; gap:48px; } }
-.about .photo{ width:190px; height:230px; border-radius:14px; object-fit:cover; border-bottom:14px solid var(--creme); box-shadow:0 0 0 6px var(--warmweiss); }
-.about h2{ font-size:40px; margin-bottom:6px; }
-.about .role{ color:var(--leise); font-size:15px; margin-bottom:16px; }
-.about p{ margin-bottom:12px; }
-.faq{ max-width:720px; margin:0 auto; }
-.faq details{ border-bottom:1px solid var(--linie); padding:18px 0; }
-.faq summary{ font-family:'Nunito',sans-serif; font-weight:700; font-size:19px; cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:16px; }
-.faq summary::-webkit-details-marker{ display:none; }
-.faq summary::after{ content:'+'; color:var(--rosa-tief); font-size:28px; }
-.faq details[open] summary::after{ content:'–'; }
-.faq p{ margin-top:10px; color:var(--leise); font-size:15.5px; }
-.final{ background:var(--gelb) url(assets/streifen-anne-gelb.svg) center/cover no-repeat; text-align:center; padding:80px 0; }
-.final .wrap{ background:var(--warmweiss); border-radius:18px; padding:40px 24px; max-width:720px; }
-.final h2{ font-size:40px; margin-bottom:14px; }
-.final p{ color:var(--leise); max-width:30em; margin:0 auto 26px; font-size:17px; }
-footer{ padding:40px 0; text-align:center; font-size:14px; color:var(--leise); }
-footer .fl{ font-family:'Bagel',serif; font-size:24px; color:var(--tinte); margin-bottom:6px; }
-footer .legal{ margin-top:14px; font-size:12px; line-height:1.8; }
-.note{ background:var(--warmweiss); border:1px dashed var(--leise); color:var(--leise); font-size:12.5px; padding:10px 16px; border-radius:8px; text-align:center; max-width:760px; margin:0 auto; }
+:root{--schwarz:#141012;--braun:#3b231a;--braun-mittel:#6b4a3c;--butter:#f6df98;--text:#1d1517;--leise:#6e5a5c;--glas:rgba(255,255,255,.58);--glas-rand:rgba(255,255,255,.85)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--text);line-height:1.6;font-size:17px;
+  background:radial-gradient(900px 600px at 85% -5%,rgba(246,223,152,.55),transparent 60%),radial-gradient(1000px 800px at -10% 20%,rgba(232,165,177,.75),transparent 60%),radial-gradient(900px 700px at 110% 70%,rgba(232,165,177,.55),transparent 60%),linear-gradient(180deg,#f7e4e7 0%,#f3d9dd 45%,#f6e6e3 100%);background-attachment:fixed}
+h1,h2,h3,h4{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.03em;line-height:1.04;color:var(--schwarz)}
+em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.glas{background:var(--glas);border:1px solid var(--glas-rand);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:28px;box-shadow:0 20px 60px rgba(90,40,50,.10)}
+.label{display:inline-block;font:600 12.5px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--braun-mittel)}
+.knopf{display:inline-flex;align-items:center;gap:10px;background:var(--schwarz);color:#fff;text-decoration:none;font:600 16px/1 "Inter Tight",sans-serif;padding:18px 28px;border-radius:999px;border:0;cursor:pointer;transition:transform .15s}
+.knopf:hover{transform:translateY(-2px)}
+.knopf .pfeil{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--butter);color:var(--schwarz);font-size:14px}
+.knopf.hell{background:var(--butter);color:var(--schwarz)}.knopf.hell .pfeil{background:var(--schwarz);color:var(--butter)}
+.knopf.klein{padding:13px 20px;font-size:14.5px}
+.knopf.rand{background:transparent;color:var(--schwarz);border:1.5px solid var(--schwarz)}
+nav{position:sticky;top:14px;z-index:20;margin:14px auto 0;max-width:1120px;padding:0 22px}
+nav .glas{display:flex;justify-content:space-between;align-items:center;padding:12px 14px 12px 24px;border-radius:999px}
+.marke{font:800 18px/1 "Inter Tight",sans-serif;letter-spacing:-.02em;color:var(--schwarz);text-decoration:none}
+.marke span{font:400 italic 19px "Instrument Serif",serif;color:var(--braun-mittel);margin-left:6px}
+nav .knopf{padding:12px 18px;font-size:14px}
+section{padding:72px 0}
+.kopf{max-width:760px;margin-bottom:38px}
+.kopf h2{font-size:clamp(36px,4.6vw,58px);font-weight:800;margin-top:14px}
+.kopf p{margin-top:18px;font-size:18.5px;color:#3a2c2e}
 
-/* Auswahl */
-.auswahl{ position:fixed; left:12px; right:12px; bottom:12px; z-index:60; max-width:720px; margin:0 auto; background:var(--weiss); border:2px solid var(--tinte); border-radius:18px; box-shadow:0 14px 40px rgba(46,39,35,.18); padding:12px 14px; display:none; }
-.auswahl.offen{ display:block; }
-.auswahl .kopf{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
-.auswahl .summe{ font-family:'Bagel',serif; font-size:26px; }
-.auswahl .zeigen{ background:none; border:none; font:inherit; font-size:14px; text-decoration:underline; cursor:pointer; color:var(--tinte); }
-.auswahl ul{ list-style:none; margin:10px 0 6px; max-height:40vh; overflow:auto; display:none; }
-.auswahl.liste ul{ display:block; }
-.auswahl li{ display:flex; align-items:center; justify-content:space-between; gap:10px; padding:7px 0; border-top:1px solid var(--linie); font-size:14.5px; }
-.auswahl .mz{ display:flex; align-items:center; gap:8px; white-space:nowrap; }
-.auswahl .mz button{ width:28px; height:28px; border-radius:50%; border:1.5px solid var(--tinte); background:none; font-size:16px; cursor:pointer; line-height:1; }
-.hinzu{ position:fixed; left:50%; top:78px; transform:translateX(-50%); background:var(--tinte); color:var(--warmweiss); padding:9px 16px; border-radius:20px; font-size:14px; z-index:61; opacity:0; transition:opacity .25s; pointer-events:none; }
-.hinzu.da{ opacity:1; }
-body.mit-auswahl{ padding-bottom:110px; }
+.hero{padding:56px 0 30px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(38px,6.2vw,84px);font-weight:800;margin:20px 0 24px}
+.hero h1 em{color:var(--braun)}
+.hero p.lead{font-size:20px;color:#3a2c2e;max-width:540px}
+.hero .cta{margin-top:32px}
+.punkte{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.punkte span{padding:10px 16px;border-radius:999px;font:600 14px/1 "Inter Tight",sans-serif;background:var(--glas);border:1px solid var(--glas-rand)}
+.foto{position:relative}
+.foto img{width:100%;display:block;border-radius:32px;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;box-shadow:0 30px 80px rgba(60,20,30,.22)}
+.foto .stempel{position:absolute;right:-14px;top:26px;background:var(--butter);color:var(--schwarz);font:700 14px/1.15 "Inter Tight",sans-serif;padding:14px 16px;border-radius:18px;transform:rotate(4deg);box-shadow:0 12px 30px rgba(60,20,30,.15);text-align:center}
+
+.zitate{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.zitat{padding:28px 26px;font:600 19px/1.4 "Inter Tight",sans-serif;letter-spacing:-.01em}
+.zitat::before{content:"„";display:block;font:400 italic 54px/0.6 "Instrument Serif",serif;color:var(--braun-mittel);margin-bottom:10px}
+.zitat .rolle{display:block;font:600 11.5px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--braun-mittel);margin-bottom:12px}
+.fazit{margin-top:26px;font:700 22px/1.35 "Inter Tight",sans-serif;letter-spacing:-.02em;max-width:760px}
+.fazit mark{background:var(--butter);padding:0 .15em;border-radius:.2em}
+
+.dunkel{background:var(--braun);color:#f7ece6;border-radius:40px;padding:64px 56px;position:relative;overflow:hidden}
+.dunkel::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(closest-side,rgba(232,165,177,.45),transparent)}
+.dunkel .label{color:var(--butter)}.dunkel h2{color:#fff}.dunkel .kopf p{color:#e8d6cf}
+.hd{display:grid;grid-template-columns:1fr 1fr;gap:40px;position:relative;z-index:1}
+.hd p{color:#e8d6cf;font-size:17px;margin-bottom:14px}
+
+.inhalt{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.punkt{padding:24px 24px}
+.punkt h4{font-size:20px;font-weight:700;margin-bottom:6px;letter-spacing:-.02em}
+.punkt p{font-size:15.5px;color:#46373a}
+
+.readings{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+.reading{padding:32px 28px;display:flex;flex-direction:column}
+.reading.haupt{background:var(--braun);color:#fff;border-radius:28px;box-shadow:0 30px 80px rgba(60,20,30,.2)}
+.reading .oben{font:600 11.5px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--braun-mittel);min-height:12px}
+.reading.haupt .oben{color:var(--butter)}
+.reading h3{font-size:30px;font-weight:800;margin:12px 0 4px}
+.reading.haupt h3{color:#fff}
+.reading .unter{color:var(--leise);font-size:15px}
+.reading.haupt .unter{color:#d9cfcf}
+.preis{font:800 52px/1 "Inter Tight",sans-serif;letter-spacing:-.04em;margin:22px 0 4px}
+.reading.haupt .preis{color:var(--butter)}
+.preis-zusatz{font-size:14px;color:var(--leise);margin-bottom:18px}
+.reading.haupt .preis-zusatz{color:#d9cfcf}
+.reading ul{list-style:none;display:grid;gap:10px;margin-bottom:24px;flex:1;align-content:start}
+.reading li{display:flex;gap:12px;font-size:15.5px;align-items:flex-start}
+.reading li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--butter);color:var(--schwarz);display:grid;place-items:center;font:800 11px "Inter Tight",sans-serif;margin-top:1px}
+.reading .knoepfe{display:grid;gap:10px}
+.reading.haupt .knopf.rand{color:#fff;border-color:#fff}
+
+.pakete{margin-top:20px;padding:36px 36px}
+.pakete h3{font-size:30px;font-weight:800}
+.pakete > p{color:#46373a;margin:8px 0 20px}
+.paket{display:grid;grid-template-columns:1.2fr 1.8fr auto auto;gap:18px;align-items:center;padding:16px 0;border-top:1px solid rgba(20,16,18,.1)}
+.paket h4{font-size:19px;font-weight:700}
+.paket .inkl{display:block;width:max-content;margin-top:6px;background:var(--butter);color:var(--schwarz);font:600 12px/1 Inter,sans-serif;padding:6px 10px;border-radius:999px;letter-spacing:0}
+.paket .was{font-size:14.5px;color:var(--leise)}
+.paket .pp{font:800 24px/1 "Inter Tight",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.paket .pp s{font:500 15px Inter,sans-serif;color:var(--leise);margin-right:8px}
+
+.guides{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.guide{padding:24px 22px;display:flex;flex-direction:column}
+.guide h4{font-size:20px;font-weight:700;letter-spacing:-.02em}
+.guide .gp{font:800 32px/1 "Inter Tight",sans-serif;letter-spacing:-.03em;margin:14px 0 4px}
+.guide .basis{font-size:13px;color:var(--leise);margin-bottom:10px}
+.guide p{font-size:15px;color:#46373a;flex:1;margin-bottom:16px}
+
+.deep{display:grid;grid-template-columns:1fr 1fr;gap:0;overflow:hidden;border-radius:36px;box-shadow:0 30px 80px rgba(60,20,30,.14)}
+.deep .links{padding:48px 46px;background:var(--braun);color:#fff}
+.deep .links p{color:#e8d6cf}
+.deep .links .label{color:var(--butter)}
+.deep .links h2{color:#fff;font-size:46px;font-weight:800;margin:14px 0 16px}
+.deep .links h2 em{color:var(--butter)}
+.deep .links p{color:#d9cfcf}
+.deep .gp{font:800 64px/1 "Inter Tight",sans-serif;letter-spacing:-.04em;color:var(--butter);margin:24px 0 6px}
+.deep .links .klein{font-size:14px;color:#bfb3b3;margin-bottom:24px}
+.deep .rechts{padding:48px 46px;background:rgba(255,255,255,.62);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.liste{list-style:none;display:grid;gap:14px}
+.liste li{display:flex;gap:14px;font-size:16.5px;align-items:flex-start}
+.liste li::before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:var(--butter);color:var(--schwarz);display:grid;place-items:center;font:800 13px "Inter Tight",sans-serif;margin-top:1px}
+
+.schritte{display:grid;grid-template-columns:repeat(3,1fr)}
+.schritt{padding:30px 28px 30px 0;border-top:3px solid var(--schwarz);margin-right:22px}
+.schritt .nr{font:800 14px/1 "Inter Tight",sans-serif;letter-spacing:.06em;color:var(--braun-mittel)}
+.schritt h3{font-size:28px;font-weight:800;margin:14px 0 10px}
+.schritt p{color:#46373a;font-size:16.5px}
+
+.ich{display:grid;grid-template-columns:.8fr 1.2fr;gap:52px;align-items:center}
+.ich img{width:100%;border-radius:30px;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;box-shadow:0 24px 60px rgba(60,20,30,.18)}
+.ich h2{font-size:clamp(36px,4.4vw,54px);font-weight:800;margin:14px 0 18px}
+.ich p{font-size:17.5px;color:#3a2c2e;margin-bottom:14px}
+.ich .verweis{display:inline-flex;margin-top:10px;font:600 15.5px "Inter Tight",sans-serif;color:var(--schwarz)}
+
+.fragen{max-width:820px}
+details{border-radius:22px;margin-bottom:12px;padding:0 26px}
+summary{list-style:none;cursor:pointer;padding:22px 0;font:700 19px/1.3 "Inter Tight",sans-serif;letter-spacing:-.01em;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:#46373a}
+.schluss{background:var(--braun);border-radius:40px;padding:72px 48px;text-align:center;color:#fff}
+.schluss h2{color:#fff;font-size:clamp(38px,5.2vw,66px);font-weight:800;margin-bottom:18px}
+.schluss h2 em{color:var(--butter)}
+.schluss p{color:#d9cfcf;max-width:560px;margin:0 auto 30px;font-size:18px}
+footer{padding:46px 0 60px;font-size:14px;color:var(--leise);text-align:center}
+footer a{color:var(--leise)}
+
+/* Auswahl / Warenkorb */
+.auswahl{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;max-width:720px;margin:0 auto;background:rgba(20,16,18,.94);color:#fff;border-radius:22px;box-shadow:0 18px 50px rgba(20,16,18,.35);padding:14px 16px;display:none;backdrop-filter:blur(14px)}
+.auswahl.offen{display:block}
+.auswahl .kopf{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0;max-width:none}
+.auswahl .summe{font:800 26px/1 "Inter Tight",sans-serif;color:var(--butter)}
+.auswahl .zeigen{background:none;border:none;font:inherit;font-size:14px;text-decoration:underline;cursor:pointer;color:#e8dede;margin-top:4px}
+.auswahl .btn{background:var(--butter);color:var(--schwarz);text-decoration:none;font:700 15px/1 "Inter Tight",sans-serif;padding:14px 20px;border-radius:999px;white-space:nowrap}
+.auswahl ul{list-style:none;margin:10px 0 6px;max-height:40vh;overflow:auto;display:none}
+.auswahl.liste ul{display:block}
+.auswahl li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.14);font-size:14.5px}
+.auswahl .mz{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.auswahl .mz button{width:28px;height:28px;border-radius:50%;border:1.5px solid #fff;background:none;color:#fff;font-size:16px;cursor:pointer;line-height:1}
+.hinzu{position:fixed;left:50%;top:84px;transform:translate(-50%,-20px);background:var(--butter);color:var(--schwarz);font:700 15px "Inter Tight",sans-serif;padding:12px 20px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:70;box-shadow:0 10px 30px rgba(60,20,30,.2)}
+.hinzu.da{opacity:1;transform:translate(-50%,0)}
+body.mit-auswahl{padding-bottom:110px}
+
+@media (max-width:900px){
+  .hero .wrap,.ich,.deep,.hd{grid-template-columns:1fr}
+  .zitate,.inhalt,.readings,.schritte{grid-template-columns:1fr}
+  .guides{grid-template-columns:1fr 1fr}
+  .foto{max-width:460px;margin:0 auto}.foto .stempel{right:8px}
+  .dunkel{padding:44px 24px;border-radius:30px}
+  .deep .links,.deep .rechts{padding:36px 24px}
+  .pakete{padding:26px 20px}
+  .paket{grid-template-columns:1fr auto;gap:8px 14px}
+  .paket .was{grid-column:1/-1;grid-row:2}
+  .paket .knopf{grid-column:1/-1}
+  .schritt{margin-right:0}
+  section{padding:52px 0}
+  .marke span{display:none}
+}
+@media (max-width:560px){.guides{grid-template-columns:1fr}}
+
+/* Human-Design-Handschrift */
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400 !important;letter-spacing:-.015em;line-height:1}
+h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mittel)}
+.hero h1{font-size:clamp(48px,7.4vw,104px)}
+.kopf h2{font-size:clamp(42px,5.4vw,72px)}
+.reading h3,.pakete h3,.schritt h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:36px;letter-spacing:-.01em}
+.deep .links h2{font-size:56px}.ich h2{font-size:clamp(42px,5vw,64px)}
+.schluss h2{font-size:clamp(44px,6vw,80px)}
+.foto .karte-bg{position:absolute;left:-40px;bottom:-26px;width:150px;padding:18px 14px 12px;border-radius:24px;text-align:center}
+.foto .karte-bg svg{width:100%;height:auto;display:block}
+.foto .karte-bg span{display:block;margin-top:6px;font:600 11px/1.2 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--braun-mittel)}
+.dunkel{background:var(--butter);color:var(--text)}
+.dunkel::after{background:radial-gradient(closest-side,rgba(232,165,177,.6),transparent)}
+.dunkel .label{color:var(--braun-mittel)}.dunkel h2{color:var(--schwarz)}
+.hd{grid-template-columns:1fr 1fr .55fr;align-items:center}
+.hd p{color:#3a2c2e}
+.hd .bild svg{width:100%;max-width:170px;display:block;margin:0 auto}
+.typen{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.typ{padding:26px 20px 24px;position:relative;overflow:hidden}
+.typ .anteil{font:600 11.5px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--braun-mittel)}
+.typ h3{font:400 30px/1.02 "Instrument Serif",serif;margin:12px 0 10px;letter-spacing:-.01em}
+.typ p{font-size:15px;color:#46373a}
+.typ .kreis{position:absolute;right:-22px;top:-22px;width:80px;height:80px;border-radius:50%;background:var(--butter);opacity:.7}
+.typ:nth-child(2) .kreis{background:#e8a5b1}.typ:nth-child(3) .kreis{background:#d9b8a8}.typ:nth-child(4) .kreis{background:#f3c9a0}.typ:nth-child(5) .kreis{background:#e6e0f0}
+.typen-cta{margin-top:24px;font:400 italic 26px/1.3 "Instrument Serif",serif;color:var(--braun)}
+.punkt h4::before{content:"✦";color:var(--braun-mittel);margin-right:8px;font-size:15px}
+.trenner{display:flex;justify-content:center;padding:10px 0 0}
+.trenner svg{width:46px;height:auto;opacity:.55}
+@media (max-width:900px){.typen{grid-template-columns:1fr 1fr}.hd{grid-template-columns:1fr}.foto .karte-bg{left:8px;bottom:-20px;width:120px}}
+@media (max-width:560px){.typen{grid-template-columns:1fr}}
+.hd-karte{border-radius:40px;padding:64px 56px}.hd-karte .hd{grid-template-columns:1fr 1fr;align-items:start}.hd-karte .hd p{color:var(--text);font-size:17px}
+@media (max-width:900px){.hd-karte{padding:40px 24px;border-radius:30px}.hd-karte .hd{grid-template-columns:1fr;gap:0}}
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap hd">
-    <div class="logo">Anne Siebenkees<span>.</span></div>
-    <a href="#pakete" class="btn hd-cta">Dein Reading</a>
+<nav><div class="glas">
+  <a class="marke" href="#">Anne Siebenkees<span>Human Design</span></a>
+  <a class="knopf" href="#pakete">Dein Reading <span class="pfeil">→</span></a>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="label">Human Design · Persönliches Reading</span>
+      <h1>Eine Landkarte für dich. <em>Keine Schublade.</em></h1>
+      <p class="lead">Dein persönliches Human Design Reading, über 50 Seiten, von Hand für dich erstellt. Ein Spiegel, an dem du prüfst, was zu dir passt: als Mensch, im Business und in deiner Familie.</p>
+      <div class="cta"><a class="knopf" href="#pakete">Dein Reading entdecken <span class="pfeil">→</span></a></div>
+      <div class="punkte"><span>Individuell berechnet</span><span>Von Hand geschrieben</span><span>Dein Reading Book zum Behalten</span></div>
+    </div>
+    <div class="foto">
+      <img src="assets/anne-pullover.jpg" alt="Anne Siebenkees">
+      <div class="stempel">über 50<br>Seiten</div>
+      <div class="karte-bg glas"><svg class="" viewBox="0 0 200 330" aria-hidden="true" fill="none" stroke="#3b231a" stroke-width="2" stroke-linejoin="round">
+  <g stroke-width="1.4" opacity=".7">
+    <line x1="100" y1="40" x2="100" y2="62"/><line x1="100" y1="100" x2="100" y2="122"/>
+    <line x1="100" y1="162" x2="100" y2="178"/><line x1="100" y1="222" x2="100" y2="240"/>
+    <line x1="100" y1="268" x2="100" y2="282"/><line x1="82" y1="150" x2="40" y2="240"/>
+    <line x1="118" y1="150" x2="160" y2="240"/><line x1="118" y1="200" x2="148" y2="184"/>
+    <line x1="72" y1="252" x2="82" y2="252"/><line x1="128" y1="252" x2="118" y2="252"/>
+    <line x1="40" y1="262" x2="80" y2="300"/><line x1="160" y1="262" x2="120" y2="300"/>
+  </g>
+  <path d="M100 8 L124 40 L76 40 Z" fill="#f6df98"/>
+  <path d="M76 62 L124 62 L100 100 Z" fill="rgba(255,255,255,.5)"/>
+  <rect x="80" y="122" width="40" height="40" rx="3" fill="#f6df98"/>
+  <path d="M100 178 L122 200 L100 222 L78 200 Z" fill="#f6df98"/>
+  <path d="M148 184 L166 196 L148 208 Z" fill="rgba(255,255,255,.5)"/>
+  <rect x="80" y="240" width="40" height="28" rx="3" fill="rgba(255,255,255,.5)"/>
+  <path d="M24 236 L58 252 L24 268 Z" fill="rgba(255,255,255,.5)"/>
+  <path d="M176 236 L142 252 L176 268 Z" fill="#f6df98"/>
+  <rect x="80" y="282" width="40" height="34" rx="3" fill="#f6df98"/>
+</svg><span>Dein Chart</span></div>
+    </div>
   </div>
 </header>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="wrap narrow">
-    <img class="hero-foto" src="anne-avatar.jpg?v=2" alt="Anne Siebenkees">
-    <div class="eyebrow">Human Design · Persönliches Reading</div>
-    <h1>Endlich verstehen,<br>wer du <span class="script">wirklich</span> bist</h1>
-    <img class="schlaufe" src="assets/schlaufe-tomate.svg" alt="">
-    <p class="sub">Dein persönliches Human Design Reading — eine tiefe, individuelle Landkarte deiner
-    Energie. Über 50 Seiten, von Hand für dich erstellt.</p>
-    <a href="#pakete" class="btn">Dein Reading entdecken</a>
-    <div class="micro">Individuell berechnet · Liebevoll gestaltet · Als PDF zum Behalten</div>
-  </div>
-</section>
-
-<!-- PAIN -->
-<section class="pad">
+<section>
   <div class="wrap">
-    <div class="eyebrow2">Kommt dir das bekannt vor?</div>
-    <h2 class="sec">Du liebst deine Kinder. Und trotzdem ist es gerade <em>zu viel</em>.</h2>
-    <p class="lead">Du hast viel gelesen, gibst jeden Tag dein Bestes.
-    Und irgendwo dazwischen bist du selbst verloren gegangen.</p>
-    <div class="pain-grid">
-      <div class="pain">Ich mache das alles für meine Kinder. Und ausgerechnet sie kriegen am wenigsten von mir.“</div>
-      <div class="pain">Warum bin ich so schnell leer, wenn andere Mütter das scheinbar locker schaffen?“</div>
-      <div class="pain">Beim ersten Kind hat alles geklappt. Beim zweiten funktioniert davon gar nichts mehr.“</div>
-      <div class="pain">Ich werde laut, obwohl ich es nicht will. Und hinterher schäme ich mich stundenlang.“</div>
+    <div class="kopf">
+      <span class="label">Alles zusammen</span>
+      <h2>Du bist mehr als <em>eine Rolle</em>.</h2>
+      <p>Du willst bewusst deinen Lebensweg finden, für deine Kinder da sein, dabei du selbst bleiben und dich selbst verwirklichen. Nicht entweder oder, sondern das, was dir guttut.</p>
     </div>
-    <p class="turn">Du bist nicht das Problem. Du weißt nur noch nicht, wie deine Energie wirklich läuft, und wie jedes deiner Kinder tickt.</p>
+    <div class="zitate">
+      <div class="zitat glas">Ich habe mich so viel angepasst, dass ich gar nicht mehr weiß, was ich eigentlich will.</div>
+      <div class="zitat glas">Ich will mich selbst verwirklichen, aber so, dass es wirklich zu mir passt.</div>
+      <div class="zitat glas">Ich will für meine Kinder da sein, ohne mich selbst dabei zu verlieren.</div>
+    </div>
+    <p class="fazit">Dein Human Design kann dir zeigen, wie du tickst, und <mark>wie du selbst, deine Arbeit und deine Familie zusammenpassen können,</mark> statt gegeneinander zu ziehen.</p>
   </div>
 </section>
 
-<!-- WHAT IS HD -->
-<section class="pad sec-sand">
+<section>
   <div class="wrap">
-    <div class="two">
-      <div>
-        <div class="eyebrow2" style="text-align:left">Was ist Human Design?</div>
-        <h2>Eine Landkarte von dir, aus dem Moment deiner Geburt</h2>
-        <p>Vielleicht hast du dich schon oft gefragt: Warum bin ich so, wie ich bin? Warum reagiert mein Kind ganz anders als ich? Und warum fühlt sich manches so schwer an, obwohl es bei anderen ganz leicht aussieht?</p>
-        <p>Human Design gibt darauf keine Regeln, sondern Antworten über dich. Aus deinem Geburtsdatum, der Uhrzeit und dem Ort entsteht deine Körpergrafik. Sie zeigt, wo deine Energie beständig fließt und wo du offen bist für das, was von außen kommt, wie du <strong>gute Entscheidungen</strong> triffst und woran du merkst, dass du <strong>gegen dich arbeitest</strong>.</p>
-        <p>Du musst dafür nichts glauben und nichts auswendig lernen. Die meisten erkennen sich beim Lesen einfach wieder. Es geht nicht darum, an dir herumzuschrauben, sondern dich daran zu erinnern, wer du eigentlich bist.</p>
+    <div class="glas hd-karte">
+      <div class="kopf">
+        <span class="label">Was ist Human Design?</span>
+        <h2>Eine Landkarte von dir, aus dem <em>Moment</em> deiner Geburt.</h2>
       </div>
-      <div>
-        <div class="sample">
-          <div class="box">
-            <div class="qs">Was sich verändern kann</div>
-            <div class="q">„Heute glaubst du es vielleicht noch nicht: wie harmonisch es bei euch zu Hause werden kann, wenn jeder weiß, wie der andere tickt und was er braucht.“</div>
-          </div>
+      <div class="hd">
+        <div>
+          <p>Aus deinem Geburtsdatum, der Uhrzeit und dem Ort entsteht deine Körpergrafik. Sie gibt dir Hinweise, wo deine Energie beständig fließt, wo du offen bist für das, was von außen kommt, wie du gute Entscheidungen triffst und woran du merkst, dass du gegen dich arbeitest.</p>
         </div>
+        <div>
+          <p>Ich nutze Human Design für mich, für meine Jungs und in meiner Arbeit. Nicht als Regelwerk, sondern als Einladung, genauer hinzuschauen.</p><p>Du liest, spürst nach und merkst ziemlich schnell, was bei dir stimmt. Genau dort beginnt es, spannend zu werden.</p>
+        </div>
+        
       </div>
     </div>
   </div>
 </section>
 
-<!-- INSIDE -->
-<section class="pad">
+
+<section>
   <div class="wrap">
-    <div class="eyebrow2">Was in deinem Reading steckt</div>
-    <h2 class="sec">Ein echter Deep Dive — keine Stichworte</h2>
-    <p class="lead">Jedes Reading berechne und schreibe ich für dich persönlich. Ohne Fachchinesisch, mit kleinen Aufgaben für deinen Alltag, zum immer wieder Nachlesen.</p>
-    <div class="inside-grid">
-      <div class="feat"><div class="ic">✦</div><div><h4>Dein Typ & deine Strategie</h4><p>Dein Grundklang: wie deine Energie fließt und wie du durchs Leben gehst, ohne dich ständig zu erschöpfen.</p></div></div>
-      <div class="feat"><div class="ic">✦</div><div><h4>Deine innere Autorität</h4><p>Wo in deinem Körper deine Entscheidungen entstehen, und warum dein Kopf dafür oft der falsche Ort ist.</p></div></div>
-      <div class="feat"><div class="ic">✦</div><div><h4>Dein Profil</h4><p>Die Rolle, in der du dich zu Hause fühlst, und wie andere dich wahrnehmen.</p></div></div>
-      <div class="feat"><div class="ic">✦</div><div><h4>Deine Zentren & Kanäle</h4><p>Was du beständig in dir trägst und wo du besonders feinfühlig bist für die Stimmungen um dich herum.</p></div></div>
-      <div class="feat"><div class="ic">✦</div><div><h4>Was du übernommen hast</h4><p>Was du über die Jahre von anderen aufgenommen hast, obwohl es nie deins war, und wie du es wieder ablegst.</p></div></div>
-      <div class="feat"><div class="ic">✦</div><div><h4>Im Alltag, Beruf & in Beziehung</h4><p>Wie du dein Design ganz praktisch lebst, Tag für Tag.</p></div></div>
-      <div class="feat"><div class="ic">✦</div><div><h4>Dein Körper</h4><p>Ernährung, Bewegung & Schlaf — passend zu deinem Design.</p></div></div>
-      <div class="feat"><div class="ic">✦</div><div><h4>Deine Numerologie</h4><p>Lebenszahl & Lebensphasen als zweite Landkarte über dich.</p></div></div>
-      <div class="feat"><div class="ic">✦</div><div><h4>Deine Heilsteine</h4><p>Welche Steine zu deinem Design passen und dich im Alltag begleiten können.</p></div></div>
+    <div class="kopf">
+      <span class="label">Die fünf Typen</span>
+      <h2>Welcher Typ <em>bist du</em>?</h2>
+      <p>Human Design unterscheidet fünf Typen. Sie beschreiben, wie deine Energie arbeitet und wie du am besten mit der Welt in Kontakt gehst.</p>
+    </div>
+    <div class="typen">
+      <div class="typ glas"><div class="kreis"></div><span class="anteil">ca. 9 %</span><h3>Manifestor</h3><p>Bringt Dinge ins Rollen und braucht die Freiheit, einfach loszulegen.</p></div>
+      <div class="typ glas"><div class="kreis"></div><span class="anteil">ca. 37 %</span><h3>Generator</h3><p>Hat eine beständige Kraft und blüht auf, wenn die Arbeit sich richtig anfühlt.</p></div>
+      <div class="typ glas"><div class="kreis"></div><span class="anteil">ca. 33 %</span><h3>Manifestierender Generator</h3><p>Schnell, vielseitig und mit vielen Leidenschaften gleichzeitig.</p></div>
+      <div class="typ glas"><div class="kreis"></div><span class="anteil">ca. 20 %</span><h3>Projektor</h3><p>Sieht andere ganz tief und leitet sie, wenn er eingeladen wird.</p></div>
+      <div class="typ glas"><div class="kreis"></div><span class="anteil">ca. 1 %</span><h3>Reflektor</h3><p>Spiegelt sein Umfeld und braucht Zeit für große Entscheidungen.</p></div>
+    </div>
+    <p class="typen-cta">Und dein Kind? Oft ist es ein ganz anderer Typ als du, und genau da beginnt das Verstehen.</p>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="kopf">
+      <span class="label">Was in deinem Reading steckt</span>
+      <h2>Ein echtes <em>Buch</em> über dich.</h2>
+      <p>Ohne Fachchinesisch, mit kleinen Aufgaben für deinen Alltag und zum immer wieder Nachlesen.</p>
+    </div>
+    <div class="inhalt">
+      <div class="punkt glas"><h4>Typ &amp; Strategie</h4><p>Wie deine Energie fließt und wie du durchs Leben gehst, ohne dich ständig zu erschöpfen.</p></div>
+      <div class="punkt glas"><h4>Innere Autorität</h4><p>Wo in deinem Körper deine Entscheidungen entstehen, und warum dein Kopf dafür nicht immer der beste Ort ist.</p></div>
+      <div class="punkt glas"><h4>Profil</h4><p>Die Rolle, in der du dich zu Hause fühlst, und wie andere dich wahrnehmen.</p></div>
+      <div class="punkt glas"><h4>Zentren &amp; Kanäle</h4><p>Was beständig in dir angelegt ist und wo du besonders feinfühlig für Stimmungen bist.</p></div>
+      <div class="punkt glas"><h4>Was du übernommen hast</h4><p>Was du von anderen aufgenommen hast, obwohl es nie deins war, und wie du es wieder ablegst.</p></div>
+      <div class="punkt glas"><h4>Alltag, Beruf &amp; Beziehung</h4><p>Wie du dein Design ganz praktisch lebst, Tag für Tag.</p></div>
+      <div class="punkt glas"><h4>Dein Körper</h4><p>Ernährung, Bewegung und Schlaf, passend zu deinem Design.</p></div>
+      <div class="punkt glas"><h4>Numerologie</h4><p>Lebenszahl und Lebensphasen als zweite Landkarte über dich.</p></div>
+      <div class="punkt glas"><h4>Heilsteine</h4><p>Welche Steine zu deinem Design passen und dich im Alltag begleiten können.</p></div>
     </div>
   </div>
 </section>
 
-<!-- PACKAGES -->
-<section class="pad sec-sand" id="pakete">
+<section id="pakete">
   <div class="wrap">
-    <div class="eyebrow2">Deine Readings</div>
-    <h2 class="sec">Wähle dein Reading</h2>
-    <p class="lead">Für dich selbst, für dein Kind oder für eure ganze Familie — individuell berechnet
-    und von Hand erstellt.</p>
-    <div class="pkgs">
-      <div class="pkg">
+    <div class="kopf">
+      <span class="label">Deine Readings</span>
+      <h2>Wähle dein <em>Reading</em>.</h2>
+      <p>Für dich, für dein Kind oder für eure ganze Familie. Du kannst mehreres auswählen und zusammen bestellen.</p>
+    </div>
+    <div class="readings">
+      <div class="reading glas">
+        <span class="oben">Für dein Kind</span>
         <h3>Kinder-Reading</h3>
-        <div class="ptag">Dein Kind wirklich verstehen</div>
-        <div class="price">99 €</div>
-        <div class="voraus">ab dem 2. Kind 79 €</div>
-        <div class="pages">ab 0 Jahren bis Teenager</div>
+        <span class="unter">Dein Kind besser verstehen · von 0 bis Teenager</span>
+        <div class="preis">99 €</div>
+        <div class="preis-zusatz">ab dem 2. Kind 79 €</div>
         <ul>
           <li>Für Eltern geschrieben, über dein Kind</li>
-          <li>Wie dein Kind tickt und was es wirklich braucht</li>
+          <li>Wie dein Kind tickt und was ihm guttut</li>
           <li>Konkrete Begleit-Ideen für euren Alltag</li>
-          <li>Inkl. Numerologie und passende Heilsteine deines Kindes</li>
+          <li>Inkl. Numerologie und passende Heilsteine</li>
         </ul>
-        <a href="https://siebenkaesehoch.myshopify.com/cart/60136464974169:1" class="btn outline">Reading sichern</a>
-        <a href="https://siebenkaesehoch.myshopify.com/cart/60136465072473:1" class="mehr">Weiteres Kind für 79 € dazu</a>
+        <div class="knoepfe">
+          <a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/60136464974169:1">Reading sichern <span class="pfeil">→</span></a>
+          <a class="knopf klein rand" href="https://siebenkaesehoch.myshopify.com/cart/60136465072473:1">Weiteres Kind für 79 € dazu</a>
+        </div>
       </div>
-      <div class="pkg feature">
-        <div class="tag">Der Anfang</div>
+      <div class="reading haupt">
+        <span class="oben">Der Anfang</span>
         <h3>Reading für dich</h3>
-        <div class="ptag">Für Erwachsene · der große Deep Dive</div>
-        <div class="price">149 €</div>
-        <div class="pages">über 50 Seiten</div>
+        <span class="unter">Für Erwachsene · dein großes Reading Book</span>
+        <div class="preis">149 €</div>
+        <div class="preis-zusatz">über 50 Seiten</div>
         <ul>
           <li>Wie deine Energie läuft und was dich leer macht</li>
           <li>Typ, Autorität, Profil, Zentren und Kanäle</li>
           <li>Übungen und kleine Schritte für den Alltag</li>
           <li>Inkl. Numerologie und passende Heilsteine</li>
         </ul>
-        <a href="https://siebenkaesehoch.myshopify.com/cart/60136452391257:1" class="btn">Reading sichern</a>
+        <div class="knoepfe">
+          <a class="knopf klein hell" href="https://siebenkaesehoch.myshopify.com/cart/60136452391257:1">Reading sichern <span class="pfeil">→</span></a>
+        </div>
       </div>
-      <div class="pkg">
+      <div class="reading glas">
+        <span class="oben">Für euch alle</span>
         <h3>Familien-Reading</h3>
-        <div class="ptag">Euer Zusammenspiel verstehen</div>
-        <div class="price">+ 59 €</div>
-        <div class="voraus">baut auf den Einzelreadings von euch allen auf</div>
+        <span class="unter">Euer Zusammenspiel verstehen</span>
+        <div class="preis">+ 59 €</div>
+        <div class="preis-zusatz">baut auf euren Einzelreadings auf</div>
         <ul>
           <li>Alle Readings eurer Familie nebeneinander</li>
           <li>Wo es bei euch reibt und wo ihr euch Kraft gebt</li>
           <li>Wer was braucht, damit ihr zusammenwachst</li>
         </ul>
-        <a href="https://siebenkaesehoch.myshopify.com/cart/60136465170777:1" class="btn outline">Familien-Reading dazu</a>
-      </div>
-    </div>
-
-
-    <div class="pakete">
-      <div class="unterh" style="margin-top:0">Für die ganze Familie</div>
-      <p class="lead" style="font-size:15px;">Alle Readings auf einmal, günstiger als einzeln. Ab zwei Kindern ist das Familien-Reading schon drin.</p>
-      <div class="liste">
-        <div class="paket"><div><h4>Mama + 1 Kind</h4><div class="drin">Reading für dich · Kinder-Reading</div></div><div class="rechts"><div><span class="statt">248 €</span><span class="p">229 €</span></div><a href="https://siebenkaesehoch.myshopify.com/cart/60136465891673:1" class="btn">Paket sichern</a></div></div>
-        <div class="paket top"><div><h4>Mama + 2 Kinder</h4><div class="drin">Reading für dich · 2 Kinder-Readings · Familien-Reading</div></div><div class="rechts"><div><span class="statt">386 €</span><span class="p">349 €</span></div><a href="https://siebenkaesehoch.myshopify.com/cart/60136466055513:1" class="btn">Paket sichern</a></div></div>
-        <div class="paket"><div><h4>Mama + 3 Kinder</h4><div class="drin">Reading für dich · 3 Kinder-Readings · Familien-Reading</div></div><div class="rechts"><div><span class="statt">465 €</span><span class="p">399 €</span></div><a href="https://siebenkaesehoch.myshopify.com/cart/60136466121049:1" class="btn">Paket sichern</a></div></div>
-        <div class="paket"><div><h4>2 Erwachsene + 1 Kind</h4><div class="drin">2 Readings für Erwachsene · Kinder-Reading · Familien-Reading</div></div><div class="rechts"><div><span class="statt">456 €</span><span class="p">409 €</span></div><a href="https://siebenkaesehoch.myshopify.com/cart/60136466186585:1" class="btn">Paket sichern</a></div></div>
-        <div class="paket"><div><h4>2 Erwachsene + 2 Kinder</h4><div class="drin">2 Readings für Erwachsene · 2 Kinder-Readings · Familien-Reading</div></div><div class="rechts"><div><span class="statt">535 €</span><span class="p">479 €</span></div><a href="https://siebenkaesehoch.myshopify.com/cart/60136466317657:1" class="btn">Paket sichern</a></div></div>
-      </div>
-    </div>
-
-    <div class="unterh">Tiefer gehen</div>
-    <p class="lead" style="font-size:15px;">Diese Readings bauen auf einem Reading für dich oder für dein Kind auf. Hast du mehrere Kinder, füg den Guide einfach für jedes Kind hinzu. Wer welchen bekommt, trägst du nach dem Kauf bei den Geburtsdaten ein.</p>
-    <div class="pkgs klein">
-      <div class="pkg mini">
-        <h3>Ernährung für dich</h3>
-        <div class="price">69 €</div>
-        <div class="voraus">baut auf deinem Reading auf</div>
-        <ul><li>Welche Ernährung und Bewegung zu deinem Körper passt</li></ul>
-        <a href="https://siebenkaesehoch.myshopify.com/cart/60136465301849:1" class="btn outline">Dazu buchen</a>
-      </div>
-      <div class="pkg mini">
-        <h3>Ernährung für dein Kind</h3>
-        <div class="price">49 €</div>
-        <div class="voraus">baut auf dem Kinder-Reading auf</div>
-        <ul><li>Wie du dein Kind passend zu seiner Bauart ernährst</li></ul>
-        <a href="https://siebenkaesehoch.myshopify.com/cart/60136465400153:1" class="btn outline">Dazu buchen</a>
-      </div>
-      <div class="pkg mini">
-        <h3>Lern-Guide Kind</h3>
-        <div class="price">39 €</div>
-        <div class="voraus">baut auf dem Kinder-Reading auf</div>
-        <ul><li>Wie dein Kind am besten lernt, egal ob Schule, Homeschooling oder Freilernen</li></ul>
-        <a href="https://siebenkaesehoch.myshopify.com/cart/60136465695065:1" class="btn outline">Dazu buchen</a>
-      </div>
-      <div class="pkg mini">
-        <h3>Schlaf-Guide Kind</h3>
-        <div class="price">15 €</div>
-        <div class="voraus">baut auf dem Kinder-Reading auf</div>
-        <ul><li>Was dein Kind zum Einschlafen und Durchschlafen braucht</li></ul>
-        <a href="https://siebenkaesehoch.myshopify.com/cart/60136465858905:1" class="btn outline">Dazu buchen</a>
-      </div>
-    </div>
-    <div class="deep">
-      <div class="innen">
-        <div>
-          <div class="kicker">Deep Dive · mit Gespräch</div>
-          <h3>Deine <em>Lebensaufgabe</em></h3>
-          <p>Das ist das Reading, mit dem du wirklich herausfindest, wofür du hier bist. Wir gehen in die Tiefe deines Lebensthemas, des Inkarnationskreuzes in deinem Chart. Und danach sprechen wir darüber, persönlich, eins zu eins.</p>
-          <div class="price">149 €</div>
-          <div class="voraus">baut auf deinem Reading für dich auf · Gespräch 45 Minuten</div>
-          <a href="https://siebenkaesehoch.myshopify.com/cart/60136465563993:1" class="btn">Deep Dive dazubuchen</a>
+        <div class="knoepfe">
+          <a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/60136465170777:1">Familien-Reading dazu <span class="pfeil">→</span></a>
         </div>
-        <ul>
+      </div>
+    </div>
+
+    <div class="pakete glas">
+      <h3>Pakete für die <em>ganze Familie</em></h3>
+      <p>Jedes Paket mit Familien-Reading: eure Readings nebeneinander, wo es reibt, wo ihr euch Kraft gebt und wer was braucht.</p>
+      <div class="paket"><h4>Mama + 1 Kind</h4><span class="was">Reading für dich · Kinder-Reading · Familien-Reading</span><span class="pp"><s>307 €</s>279 €</span><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/61048860836185:1">Paket sichern</a></div>
+      <div class="paket"><h4>Mama + 2 Kinder</h4><span class="was">Reading für dich · 2 Kinder-Readings · Familien-Reading</span><span class="pp"><s>386 €</s>349 €</span><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/60136466055513:1">Paket sichern</a></div>
+      <div class="paket"><h4>Mama + 3 Kinder</h4><span class="was">Reading für dich · 3 Kinder-Readings · Familien-Reading</span><span class="pp"><s>465 €</s>399 €</span><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/60136466121049:1">Paket sichern</a></div>
+      <div class="paket"><h4>2 Erwachsene + 1 Kind</h4><span class="was">2 Readings für Erwachsene · Kinder-Reading · Familien-Reading</span><span class="pp"><s>456 €</s>409 €</span><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/60136466186585:1">Paket sichern</a></div>
+      <div class="paket"><h4>2 Erwachsene + 2 Kinder</h4><span class="was">2 Readings für Erwachsene · 2 Kinder-Readings · Familien-Reading</span><span class="pp"><s>535 €</s>479 €</span><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/60136466317657:1">Paket sichern</a></div>
+      <div class="paket"><h4>2 Erwachsene + 3 Kinder</h4><span class="was">2 Readings für Erwachsene · 3 Kinder-Readings · Familien-Reading</span><span class="pp"><s>614 €</s>529 €</span><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/61048860868953:1">Paket sichern</a></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kopf">
+      <span class="label">Tiefer gehen</span>
+      <h2>Guides, die <em>aufbauen</em>.</h2>
+      <p>Sie bauen auf einem Reading für dich oder dein Kind auf. Bei mehreren Kindern fügst du den Guide für jedes Kind hinzu und trägst nach dem Kauf bei den Geburtsdaten ein, wer welchen bekommt.</p>
+    </div>
+    <div class="guides">
+      <div class="guide glas"><h4>Ernährung für dich</h4><div class="gp">69 €</div><div class="basis">baut auf deinem Reading auf</div><p>Welche Ernährung und Bewegung zu deinem Körper passt.</p><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/60136465301849:1">Dazu buchen</a></div>
+      <div class="guide glas"><h4>Ernährung für dein Kind</h4><div class="gp">49 €</div><div class="basis">baut auf dem Kinder-Reading auf</div><p>Wie du dein Kind passend zu seiner Bauart ernährst.</p><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/60136465400153:1">Dazu buchen</a></div>
+      <div class="guide glas"><h4>Lern-Guide Kind</h4><div class="gp">39 €</div><div class="basis">baut auf dem Kinder-Reading auf</div><p>Wie dein Kind am besten lernt, ob Schule, Homeschooling oder Freilernen.</p><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/60136465695065:1">Dazu buchen</a></div>
+      <div class="guide glas"><h4>Schlaf-Guide Kind</h4><div class="gp">15 €</div><div class="basis">baut auf dem Kinder-Reading auf</div><p>Was dein Kind zum Einschlafen und Durchschlafen braucht.</p><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/60136465858905:1">Dazu buchen</a></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="deep">
+      <div class="links">
+        <span class="label">Deep Dive · Zubuchung zu deinem Reading</span>
+        <h2>Deine <em>Lebensaufgabe</em>.</h2>
+        <p>Der eigentliche Deep Dive: Wir gehen in die Tiefe deines Lebensthemas, des Inkarnationskreuzes in deinem Chart, und schauen, wofür du hier bist, wie du am besten arbeitest und welches Business zu dir passt. Danach sprechen wir persönlich darüber.</p><p style="margin-top:12px">Er baut auf deinem Reading für dich auf: Erst buchst du dein Reading, dann nimmst du den Deep Dive dazu.</p>
+        <div class="gp">149 €</div>
+        <div class="klein">baut auf deinem Reading für dich auf · Gespräch 45 Minuten</div>
+        <a class="knopf hell" href="https://siebenkaesehoch.myshopify.com/cart/60136465563993:1">Deep Dive dazubuchen <span class="pfeil">→</span></a>
+      </div>
+      <div class="rechts">
+        <ul class="liste">
           <li>Die vier Tore deines Lebensthemas, jedes einzeln erklärt</li>
-          <li>Licht und Schatten: wo deine Aufgabe dich trägt und wo sie dich ausbremst</li>
+          <li>Licht und Schatten: wo deine Aufgabe dir Kraft gibt und wo sie dich ausbremst</li>
           <li>Dein Lebensthema im Zusammenhang mit deinem ganzen Chart</li>
+          <li>Was das für deine Arbeit heißt: wie du arbeitest und welches Business zu dir passt</li>
           <li>Zu jedem Tor Fragen zum Schreiben und Nachspüren</li>
-          <li><strong>45 Minuten persönliche Auswertung mit mir per Video:</strong> Wir schauen gemeinsam, was das für dein Leben heißt und wie dein nächster Schritt aussieht</li>
+          <li>45 Minuten persönliche Auswertung mit mir per Video: was das für dein Leben heißt und wie dein nächster Schritt aussieht</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- STEPS -->
-<section class="pad" id="bestellen">
+<section>
   <div class="wrap">
-    <div class="eyebrow2">So einfach geht's</div>
-    <h2 class="sec">In drei Schritten zu deinem Reading</h2>
-    <div class="steps">
-      <div class="step"><div class="n">1</div><h4>Reading wählen & buchen</h4><p>Such dir dein Reading aus und schließe die Bestellung bequem ab.</p></div>
-      <div class="step"><div class="n">2</div><h4>Geburtsdaten angeben</h4><p>Du erhältst ein kurzes Formular für Geburtsdatum, -zeit & -ort.</p></div>
-      <div class="step"><div class="n">3</div><h4>Dein PDF erhalten</h4><p>Ich erstelle dein Reading von Hand und sende es dir als PDF — innerhalb weniger Tage.</p></div>
-    </div>
-    <div style="text-align:center; margin-top:44px;">
-      <a href="#pakete" class="btn">Jetzt mein Reading sichern</a>
-    </div>
-    
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section class="pad sec-sand">
-  <div class="wrap">
-    <div class="about">
-      <img class="photo" src="anne-avatar.jpg?v=2" alt="Anne Siebenkees">
-      <div>
-        <div class="eyebrow2" style="text-align:left">Über mich</div>
-        <h2>Hi, ich bin Anne</h2>
-        <div class="role">Mentorin · Unternehmerin · Mama</div>
-        <p>Human Design hat meinen Blick auf mich selbst und die Menschen um mich herum tief verändert —
-        wie viel Druck es herausnimmt und wie viel Klarheit es schenkt, wenn wir verstehen, wie wir
-        wirklich gestrickt sind.</p>
-        <p>Jedes Reading erstelle ich mit viel Sorgfalt und Liebe individuell für dich. Mein Wunsch ist,
-        dass du dich danach nicht „analysiert", sondern <strong>gesehen</strong> fühlst — und ermutigt,
-        deinen eigenen Weg klarer zu gehen.</p>
-      </div>
+    <div class="kopf"><span class="label">So einfach geht's</span><h2>In <em>drei</em> Schritten zu deinem Reading.</h2></div>
+    <div class="schritte">
+      <div class="schritt"><span class="nr">01</span><h3>Wählen &amp; buchen</h3><p>Such dir dein Reading aus und schließ die Bestellung ab.</p></div>
+      <div class="schritt"><span class="nr">02</span><h3>Geburtsdaten</h3><p>Du bekommst ein kurzes Formular für Geburtsdatum, -zeit und -ort.</p></div>
+      <div class="schritt"><span class="nr">03</span><h3>Dein Reading Book</h3><p>Ich erstelle dein Reading von Hand, und du bekommst es binnen 5 Tagen.</p></div>
     </div>
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="pad">
-  <div class="wrap">
-    <div class="eyebrow2">Häufige Fragen</div>
-    <h2 class="sec">Gut zu wissen</h2>
-    <div class="faq">
-      <details open><summary>Was brauchst du von mir?</summary><p>Dein genaues Geburtsdatum, deine Geburtszeit (möglichst exakt) und deinen Geburtsort. Nach der Buchung bekommst du dafür ein kurzes Formular. Für Kinder- und Familien-Readings entsprechend die Daten aller Personen.</p></details>
-      <details><summary>Wie schnell bekomme ich mein Reading?</summary><p>Da jedes Reading individuell von Hand erstellt wird, erhältst du es innerhalb weniger Tage nach Eingang deiner Daten als PDF per E-Mail.</p></details>
-      <details><summary>Brauche ich Vorwissen über Human Design?</summary><p>Nein. Dein Reading ist so geschrieben, dass du alles ohne Vorwissen verstehst — Schritt für Schritt, in klarer, warmer Sprache.</p></details>
-      <details><summary>Ist das eine Beratung oder Therapie?</summary><p>Nein. Human Design ist ein Werkzeug der Selbstreflexion und liebevollen Orientierung. Es ersetzt keine medizinische, psychologische oder therapeutische Beratung.</p></details>
+<section>
+  <div class="wrap ich">
+    <img src="assets/anne-mit-jungs.jpg" alt="Anne Siebenkees mit ihren drei Söhnen">
+    <div>
+      <span class="label">Über mich</span>
+      <h2>Hi, ich bin <em>Anne</em>.</h2>
+      <p>Ich bin Mama von drei Jungs, und Human Design hat meinen Blick auf mich und auf jedes meiner Kinder verändert. Es nimmt so viel Druck heraus, wenn wir verstehen, wie wir und unsere Kinder gestrickt sind.</p>
+      <p>Jedes Reading erstelle ich mit viel Sorgfalt für dich. Mein Wunsch ist, dass du dich danach nicht analysiert fühlst, sondern gesehen, und ermutigt, deinen eigenen Weg klarer zu gehen.</p>
+      <a class="verweis" href="https://annesiebenkees-ai.github.io/mentoring/">Du willst Human Design als ersten Schritt nutzen, um dir ein Business aufzubauen, das wirklich zu dir passt? Dann schau dir mein Business-Mentoring an, und lass uns sprechen →</a>
     </div>
   </div>
 </section>
 
-<!-- FINAL CTA -->
-<section class="final">
-  <div class="wrap narrow">
-    <h2>Lerne dich selbst auf einer neuen Ebene kennen</h2>
-    <p>Dein persönliches Human Design Reading — eine Landkarte zurück zu dir. Zum immer wieder Nachlesen.</p>
-    <a href="#pakete" class="btn">Dein Reading sichern</a>
+<section>
+  <div class="wrap">
+    <div class="kopf"><span class="label">Gut zu wissen</span><h2>Deine <em>Fragen</em>.</h2></div>
+    <div class="fragen">
+      <details class="glas"><summary>Was brauchst du von mir?</summary><p>Dein genaues Geburtsdatum, deine Geburtszeit (möglichst exakt) und deinen Geburtsort. Nach der Buchung bekommst du dafür ein kurzes Formular, bei Kinder- und Familien-Readings für alle Personen.</p></details>
+      <details class="glas"><summary>Wie schnell bekomme ich mein Reading?</summary><p>Binnen 5 Tagen nach Eingang deiner Daten bekommst du dein Reading Book per E-Mail.</p></details>
+      <details class="glas"><summary>Brauche ich Vorwissen über Human Design?</summary><p>Nein. Dein Reading ist so geschrieben, dass du alles ohne Vorwissen verstehst.</p></details>
+      <details class="glas"><summary>Ist das eine Beratung oder Therapie?</summary><p>Nein. Human Design ist ein Werkzeug der Selbstreflexion und ersetzt keine medizinische, psychologische oder therapeutische Beratung.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="schluss">
+      <h2>Lerne dich auf einer <em>neuen Ebene</em> kennen.</h2>
+      <p>Dein persönliches Reading ist eine Landkarte zurück zu dir, zum immer wieder Nachlesen.</p>
+      <a class="knopf hell" href="#pakete">Dein Reading sichern <span class="pfeil">→</span></a>
+    </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <div class="fl">Anne Siebenkees</div>
-    <div><a href="https://instagram.com/annesiebenkees" target="_blank" rel="noopener">@annesiebenkees</a></div>
-    <div class="legal">
-      © Anne Siebenkees · <a href="https://checkout.shopify.com/64395542761/policies/26722894057.html?locale=de" target="_blank" rel="noopener">Impressum</a> · <a href="https://checkout.shopify.com/64395542761/policies/26722795753.html?locale=de" target="_blank" rel="noopener">Datenschutz</a> · <a href="https://checkout.shopify.com/64395542761/policies/26722828521.html?locale=de" target="_blank" rel="noopener">AGB</a> · <a href="https://checkout.shopify.com/64395542761/policies/26722762985.html?locale=de" target="_blank" rel="noopener">Widerruf</a><br>
-      Human Design ist ein Werkzeug der Selbstreflexion. Es ersetzt keine medizinische, psychologische oder therapeutische Beratung.
-    </div>
+    <div>Anne Siebenkees · <a href="https://instagram.com/annesiebenkees" target="_blank" rel="noopener">@annesiebenkees</a></div>
+    <div style="margin-top:8px">© Anne Siebenkees · <a href="https://checkout.shopify.com/64395542761/policies/26722894057.html?locale=de" target="_blank" rel="noopener">Impressum</a> · <a href="https://checkout.shopify.com/64395542761/policies/26722795753.html?locale=de" target="_blank" rel="noopener">Datenschutz</a> · <a href="https://checkout.shopify.com/64395542761/policies/26722828521.html?locale=de" target="_blank" rel="noopener">AGB</a> · <a href="https://checkout.shopify.com/64395542761/policies/26722762985.html?locale=de" target="_blank" rel="noopener">Widerruf</a></div>
+    <div style="margin-top:8px">Human Design ist ein Werkzeug der Selbstreflexion. Es ersetzt keine medizinische, psychologische oder therapeutische Beratung.</div>
   </div>
 </footer>
-
 
 <div class="auswahl" id="auswahl" aria-live="polite">
   <div class="kopf">
@@ -450,7 +511,8 @@ body.mit-auswahl{ padding-bottom:110px; }
     "60136465170777":["Familien-Reading",59], "60136465301849":["Ernährung für dich",69], "60136465400153":["Ernährung für dein Kind",49],
     "60136465563993":["Deep Dive Lebensaufgabe mit Gespräch",149], "60136465695065":["Lern-Guide Kind",39], "60136465858905":["Schlaf-Guide Kind",15],
     "60136465891673":["Paket Mama + 1 Kind",229], "60136466055513":["Paket Mama + 2 Kinder",349], "60136466121049":["Paket Mama + 3 Kinder",399],
-    "60136466186585":["Paket 2 Erwachsene + 1 Kind",409], "60136466317657":["Paket 2 Erwachsene + 2 Kinder",479]
+    "60136466186585":["Paket 2 Erwachsene + 1 Kind",409], "60136466317657":["Paket 2 Erwachsene + 2 Kinder",479],
+    "61048860836185":["Paket Mama + 1 Kind mit Familien-Reading",279], "61048860868953":["Paket 2 Erwachsene + 3 Kinder",529]
   };
   const KIND="60136464974169", GESCHW="60136465072473";
   let a = {};
