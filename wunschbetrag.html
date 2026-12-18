@@ -30,7 +30,7 @@ em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:40
 h1{font-size:clamp(34px,7vw,52px);font-weight:800;margin-bottom:18px}
 h1 em{color:var(--braun)}
 .text p{margin-bottom:14px;color:#3a2c2e;font-size:17.5px}
-.karte{padding:30px 26px;margin-top:26px}
+.karte{padding:30px 26px}
 .label{display:inline-flex;align-items:center;gap:8px;font:600 12.5px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--braun-mittel)}
 .label::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--honig)}
 .betrag{font:800 72px/1 "Inter Tight",sans-serif;letter-spacing:-.04em;margin:16px 0 6px;color:var(--schwarz)}
@@ -56,14 +56,8 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
 <body>
 <main class="wrap">
   <div class="kopf">
-    <img src="anne-avatar.jpg" alt="Anne Siebenkees">
+    <img src="assets/anne-portrait-nah.jpg" alt="Anne Siebenkees">
     <div class="marke">Anne Siebenkees<span>Human Design Readings</span></div>
-  </div>
-
-  <h1><span id="anrede">Wie schön</span>, dass dich dein Reading <em>berührt</em> hat.</h1>
-  <div class="text">
-    <p>Ich habe dir vorher keinen Preis genannt, und deshalb möchte ich jetzt auch keinen festen verlangen. Du entscheidest selbst, was es dir wert ist.</p>
-    <p>Offiziell kostet ein Reading für Erwachsene 149 €. Alles darunter ist genauso in Ordnung, und wenn gerade nichts geht, dann nimm es einfach als Geschenk.</p>
   </div>
 
   <div class="karte glas">
@@ -113,8 +107,6 @@ function zeige(){
   }
 }
 r.addEventListener("input", zeige);
-var n = new URLSearchParams(location.search).get("name");
-if (n) document.getElementById("anrede").textContent = "Liebe " + n.replace(/[<>]/g, "").slice(0, 30) + ", wie schön";
 zeige();
 </script>
 </body>
