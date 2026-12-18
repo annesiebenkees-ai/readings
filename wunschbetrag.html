@@ -34,7 +34,6 @@ h1 em{color:var(--braun)}
 .label{display:inline-flex;align-items:center;gap:8px;font:600 12.5px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--braun-mittel)}
 .label::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--honig)}
 .betrag{font:800 72px/1 "Inter Tight",sans-serif;letter-spacing:-.04em;margin:16px 0 6px;color:var(--schwarz)}
-.hinweis{font-size:15px;color:var(--leise);min-height:48px}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:10px;border-radius:999px;margin:22px 0 8px;
   background:linear-gradient(90deg,var(--braun) 0%,var(--braun) var(--p,40%),rgba(59,35,26,.15) var(--p,40%));outline:none}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--honig);border:4px solid var(--braun);cursor:pointer;box-shadow:0 6px 16px rgba(59,35,26,.2)}
@@ -63,7 +62,6 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
   <div class="karte glas">
     <div class="label">Dein Betrag</div>
     <div class="betrag"><span id="wert">60</span> €</div>
-    <div class="hinweis" id="hinweis"></div>
     <input type="range" id="regler" min="0" max="30" step="1" value="12" aria-label="Betrag wählen">
     <div class="skala"><span>0 €</span><span>149 €</span></div>
     <a class="knopf" id="zahlen" href="#">Betrag zahlen <span class="pfeil">→</span></a>
@@ -84,20 +82,12 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
 // Stufe 0 = Geschenk, Stufen 1–29 = 5…145 €, Stufe 30 = 149 €
 var V = {5:"61188450386265",10:"61188450419033",15:"61188450451801",20:"61188450484569",25:"61188450517337",30:"61188450550105",35:"61188450582873",40:"61188450615641",45:"61188450648409",50:"61188450681177",55:"61188450713945",60:"61188450746713",65:"61188450779481",70:"61188450812249",75:"61188450845017",80:"61188450877785",85:"61188450910553",90:"61188450943321",95:"61188450976089",100:"61188451008857",105:"61188451041625",110:"61188451074393",115:"61188451107161",120:"61188451139929",125:"61188451172697",130:"61188451205465",135:"61188451238233",140:"61188451271001",145:"61188451303769",149:"61188451336537"};
 var r = document.getElementById("regler"), wert = document.getElementById("wert"),
-    hin = document.getElementById("hinweis"), knopf = document.getElementById("zahlen"),
+    knopf = document.getElementById("zahlen"),
     gesch = document.getElementById("geschenk");
 function betrag(s){ return s === 30 ? 149 : s * 5; }
-function satz(b){
-  if (b === 0) return "Ganz ohne Geld, von Herzen.";
-  if (b < 50) return "Ein kleines Dankeschön, das ist völlig in Ordnung.";
-  if (b < 100) return "Ein schöner Ausgleich, danke dir.";
-  if (b < 149) return "Das ist sehr großzügig, danke dir von Herzen.";
-  return "Der volle Preis. Danke, dass du meine Arbeit so wertschätzt.";
-}
 function zeige(){
   var s = +r.value, b = betrag(s);
   wert.textContent = b;
-  hin.textContent = satz(b);
   r.style.setProperty("--p", (s / 30 * 100) + "%");
   if (b === 0){ knopf.classList.add("aus"); gesch.style.display = "block"; }
   else {
