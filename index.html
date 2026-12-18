@@ -6,7 +6,8 @@
 <title>Human Design Readings · Anne Siebenkees</title>
 <meta name="description" content="Persönliche Human Design Readings von Anne Siebenkees: für dich, für dein Kind und für eure ganze Familie. Von Hand erstellt, als PDF zum Behalten.">
 <!--
-  Fassung 11.12.2026: neuer Look wie die Mentoring-Seite (Puderrosa, Schwarz, Schokobraun, Butter, Milchglas).
+  Fassung 18.12.2026: Sand-Design der Readings (Sand, Espresso, Honig, Butter, Puderrosa als Akzent, weiße Flächen). Vorher: _sicherung-vor-sand-2026-12-18/index.html
+  Fassung 11.12.2026: Look wie die Mentoring-Seite.
   Preise, Shopify-Varianten-IDs und Warenkorb-Skript unverändert. Alte Fassung: _sicherung-2026-12-11/index.html
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -210,6 +211,93 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
 @media (max-width:560px){.typen{grid-template-columns:1fr}}
 .hd-karte{border-radius:40px;padding:64px 56px}.hd-karte .hd{grid-template-columns:1fr 1fr;align-items:start}.hd-karte .hd p{color:var(--text);font-size:17px}
 @media (max-width:900px){.hd-karte{padding:40px 24px;border-radius:30px}.hd-karte .hd{grid-template-columns:1fr;gap:0}}
+
+/* ===== SAND-DESIGN 18.12.2026 (wie die Readings) ===== */
+:root{--schwarz:#3b231a;--braun:#3b231a;--braun-mittel:#7a5a48;--butter:#f6df98;--honig:#e3b54a;--puder:#e8a5b1;--sand:#ebe2d6;--sand-hell:#f7f2ec;--butter-kachel:#fbf1cf;--puder-kachel:#f8e4e8;--text:#2b1d17;--leise:#7a6a60;--glas:var(--sand-hell);--glas-rand:transparent}
+body{background:linear-gradient(var(--sand) 0 140px,#fdfbf8 140px);color:var(--text)}
+.glas{background:var(--sand-hell);border:0;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;border-radius:18px}
+nav .glas{background:rgba(253,251,248,.92);border:1px solid #eadfd2;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+h1,h2,h3,h4{color:var(--braun)}
+h1 em,h2 em{color:var(--braun-mittel)}
+.label{color:var(--braun-mittel);display:inline-flex;align-items:center;gap:10px}
+.label::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--honig)}
+.kopf h2::after{content:"";display:block;width:52px;height:4px;border-radius:4px;background:var(--puder);margin-top:22px}
+.schluss h2::after,.deep h2::after{content:none}
+.knopf{background:var(--braun)}
+.knopf.hell{background:var(--honig);color:var(--braun)}.knopf.hell .pfeil{background:var(--braun);color:var(--honig)}
+.knopf.rand{background:transparent;color:var(--braun);border-color:var(--braun)}
+.knopf .pfeil{background:var(--honig);color:var(--braun)}
+
+/* Kopf wie das Deckblatt: Sand, freigestellt, Chart schräg angepinnt */
+.hero{background:var(--sand);padding:84px 0 0;margin-top:-76px;overflow:hidden}
+.hero .wrap{grid-template-columns:1.05fr .95fr;align-items:end;padding-top:30px;gap:24px}
+.hero .text{padding-bottom:70px}
+.hero h1 em{color:#c9952a}
+.hero h1::after{content:"";display:block;width:60px;height:5px;border-radius:5px;background:var(--puder);margin-top:26px}
+.punkte span{background:rgba(255,255,255,.6);border:0}
+.foto{position:relative;align-self:end;min-height:690px}
+.foto img.frei{position:relative;z-index:2;width:auto;height:690px;max-width:none;aspect-ratio:auto;object-fit:contain;border-radius:0;box-shadow:none;display:block;margin-left:auto;margin-right:40px;filter:drop-shadow(0 18px 26px rgba(59,35,26,.16))}
+.foto .stempel{display:none}
+.foto .karte-bg{background:#fff;border-radius:16px;left:10px;top:70px;bottom:auto;width:190px;transform:rotate(-7deg);box-shadow:0 18px 40px rgba(59,35,26,.16);z-index:1}
+.foto .karte-bg::before{content:"";position:absolute;top:-12px;left:50%;width:74px;height:24px;margin-left:-37px;background:rgba(246,223,152,.85);transform:rotate(3deg)}
+.foto .von{position:absolute;left:24px;bottom:70px;z-index:3;text-align:left;font:600 11px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--braun)}
+.foto .von b{display:block;font:400 26px/1.05 "Instrument Serif",serif;letter-spacing:0;text-transform:none;margin-top:6px}
+
+.hero h1{font-size:clamp(42px,5.4vw,74px)}
+.hero p.lead{font-size:18.5px}
+.aila-reihe{display:grid;grid-template-columns:1.3fr .7fr;gap:64px;align-items:center}
+.aila-reihe h2{font-size:clamp(42px,5vw,64px);margin:14px 0 22px}
+.aila-reihe p{font-size:17.5px;color:#3a2c2e;margin-bottom:14px;max-width:620px}
+.aila-liste{list-style:none;border-top:1px solid #e3d6c8}
+.aila-liste li{display:flex;align-items:baseline;gap:18px;padding:20px 4px;border-bottom:1px solid #e3d6c8;font:400 30px/1.1 "Instrument Serif",serif;color:var(--braun)}
+.aila-liste li span{font:600 12px/1 Inter,sans-serif;letter-spacing:.16em;color:var(--braun-mittel);width:16px}
+@media (max-width:900px){.aila-reihe{grid-template-columns:1fr;gap:28px}}
+/* Flächen */
+.zitat::before{color:var(--puder)}
+.fazit mark{background:var(--butter-kachel)}
+.hd-karte{background:var(--butter-kachel)}
+.typ .kreis{background:var(--honig);opacity:.35}
+.typ:nth-child(2) .kreis{background:var(--puder);opacity:.45}.typ:nth-child(3) .kreis{background:#d9b8a8;opacity:.6}.typ:nth-child(4) .kreis{background:var(--sand);opacity:1}.typ:nth-child(5) .kreis{background:var(--butter);opacity:.7}
+.punkt h4::before{color:var(--puder)}
+.buch-reihe{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+.buch-reihe img{width:100%;border-radius:18px;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;position:sticky;top:96px}
+.buch-reihe .inhalt{grid-template-columns:1fr 1fr}
+.reading.haupt{background:var(--braun);border-radius:18px;box-shadow:0 24px 60px rgba(59,35,26,.18)}
+.reading.haupt .oben,.reading.haupt .preis{color:var(--honig)}
+.reading li::before,.liste li::before{background:var(--butter-kachel);color:var(--braun)}
+.reading.haupt li::before{background:var(--honig)}
+.pakete{background:#fff;border:1px solid #eadfd2}
+.paket{border-top-color:#eadfd2}
+.paket .inkl{background:var(--puder-kachel)}
+.guide:nth-child(odd){background:var(--butter-kachel)}.guide:nth-child(even){background:var(--puder-kachel)}
+.deep{border-radius:18px;box-shadow:none}
+.deep .links{background:var(--braun)}
+.deep .links .label,.deep .links h2 em,.deep .gp{color:var(--honig)}
+.deep .rechts{background:var(--sand);backdrop-filter:none}
+.schritt{border-top:3px solid var(--braun)}
+.schritt .nr{color:var(--puder);font-size:16px}
+.ich img{border-radius:18px;box-shadow:none}
+.familie-bild{margin-top:36px}
+.familie-bild img{width:100%;border-radius:18px;aspect-ratio:16/9;object-fit:cover;object-position:50% 12%}
+details.glas{background:var(--sand-hell)}
+.schluss{background:var(--sand);color:var(--braun);border-radius:18px}
+.schluss h2{color:var(--braun)}.schluss h2 em{color:#c9952a}
+.schluss p{color:#5a463b}
+.schluss h2::after{content:"";display:block;width:60px;height:5px;border-radius:5px;background:var(--puder);margin:24px auto 0}
+.auswahl{background:rgba(59,35,26,.96)}
+.auswahl .summe{color:var(--honig)}.auswahl .btn,.hinzu{background:var(--honig);color:var(--braun)}
+@media (max-width:900px){
+  .hero{margin-top:-76px;padding-top:94px}
+  .hero .wrap{grid-template-columns:1fr;gap:10px}
+  .hero .text{padding-bottom:10px}
+  .foto{min-height:470px;max-width:none;width:100%;margin:0}
+  .foto img.frei{height:470px;margin-right:0}
+  .foto .karte-bg{left:4px;top:auto;bottom:150px;width:130px}
+  .foto .von{bottom:24px}
+  .buch-reihe{grid-template-columns:1fr}.buch-reihe img{position:static;aspect-ratio:1/1}
+  .buch-reihe .inhalt{grid-template-columns:1fr}
+  .familie-bild img{aspect-ratio:4/3}
+}
 </style>
 </head>
 <body>
@@ -221,15 +309,15 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
 
 <header class="hero">
   <div class="wrap">
-    <div>
+    <div class="text">
       <span class="label">Human Design · Persönliches Reading</span>
-      <h1>Eine Landkarte für dich. <em>Keine Schublade.</em></h1>
-      <p class="lead">Dein persönliches Human Design Reading, über 50 Seiten, von Hand für dich erstellt. Ein Spiegel, an dem du prüfst, was zu dir passt: als Mensch, im Business und in deiner Familie.</p>
+      <h1>Zurück zu dem Menschen, <em>der du eigentlich bist.</em></h1>
+      <p class="lead">Vielleicht hast du dich über die Jahre so sehr an alles und jeden angepasst, dass du gar nicht mehr genau weißt, was du selbst eigentlich brauchst. Dein Human Design Reading hilft dir, dich wieder daran zu erinnern, weil es dir zeigt, wie deine Energie fließt, wie du gute Entscheidungen triffst und was dir guttut. Ich schreibe es persönlich für dich, über 50 Seiten zum Lesen, Nachspüren und immer wieder Aufschlagen.</p>
       <div class="cta"><a class="knopf" href="#pakete">Dein Reading entdecken <span class="pfeil">→</span></a></div>
       <div class="punkte"><span>Individuell berechnet</span><span>Von Hand geschrieben</span><span>Dein Reading Book zum Behalten</span></div>
     </div>
     <div class="foto">
-      <img src="assets/anne-pullover.jpg" alt="Anne Siebenkees">
+      <img class="frei" src="assets/anne-stehend-frei.webp" alt="Anne Siebenkees">
       <div class="stempel">über 50<br>Seiten</div>
       <div class="karte-bg glas"><svg class="" viewBox="0 0 200 330" aria-hidden="true" fill="none" stroke="#3b231a" stroke-width="2" stroke-linejoin="round">
   <g stroke-width="1.4" opacity=".7">
@@ -250,6 +338,7 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
   <path d="M176 236 L142 252 L176 268 Z" fill="#f6df98"/>
   <rect x="80" y="282" width="40" height="34" rx="3" fill="#f6df98"/>
 </svg><span>Dein Chart</span></div>
+      <div class="von">Ein Reading von<b>Anne Siebenkees</b></div>
     </div>
   </div>
 </header>
@@ -257,16 +346,16 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
 <section>
   <div class="wrap">
     <div class="kopf">
-      <span class="label">Alles zusammen</span>
+      <span class="label">Vielleicht kennst du das</span>
       <h2>Du bist mehr als <em>eine Rolle</em>.</h2>
-      <p>Du willst bewusst deinen Lebensweg finden, für deine Kinder da sein, dabei du selbst bleiben und dich selbst verwirklichen. Nicht entweder oder, sondern das, was dir guttut.</p>
+      <p>Vielleicht kennst du diese Abende, an denen die Kinder endlich schlafen und du dich fragst, wo du selbst eigentlich geblieben bist. Du möchtest für deine Familie da sein und gleichzeitig deinen eigenen Weg gehen, und oft fühlt es sich an, als müsstest du dich zwischen beidem entscheiden.</p>
     </div>
     <div class="zitate">
       <div class="zitat glas">Ich habe mich so viel angepasst, dass ich gar nicht mehr weiß, was ich eigentlich will.</div>
       <div class="zitat glas">Ich will mich selbst verwirklichen, aber so, dass es wirklich zu mir passt.</div>
       <div class="zitat glas">Ich will für meine Kinder da sein, ohne mich selbst dabei zu verlieren.</div>
     </div>
-    <p class="fazit">Dein Human Design kann dir zeigen, wie du tickst, und <mark>wie du selbst, deine Arbeit und deine Familie zusammenpassen können,</mark> statt gegeneinander zu ziehen.</p>
+    <p class="fazit">Dein Human Design kann dir zeigen, warum sich manches so schwer anfühlt und <mark>wie du selbst, deine Arbeit und deine Familie zusammenpassen können,</mark> statt ständig gegeneinander zu ziehen.</p>
   </div>
 </section>
 
@@ -279,10 +368,10 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
       </div>
       <div class="hd">
         <div>
-          <p>Aus deinem Geburtsdatum, der Uhrzeit und dem Ort entsteht deine Körpergrafik. Sie gibt dir Hinweise, wo deine Energie beständig fließt, wo du offen bist für das, was von außen kommt, wie du gute Entscheidungen triffst und woran du merkst, dass du gegen dich arbeitest.</p>
+          <p>Aus deinem Geburtsdatum, der Uhrzeit und dem Ort entsteht deine Körpergrafik. Sie zeigt dir, wo deine Energie beständig fließt und wo du sehr offen bist für das, was von außen auf dich einwirkt, und sie gibt dir Hinweise, wie du gute Entscheidungen triffst und woran du merkst, dass du gerade gegen dich selbst arbeitest.</p>
         </div>
         <div>
-          <p>Ich nutze Human Design für mich, für meine Jungs und in meiner Arbeit. Nicht als Regelwerk, sondern als Einladung, genauer hinzuschauen.</p><p>Du liest, spürst nach und merkst ziemlich schnell, was bei dir stimmt. Genau dort beginnt es, spannend zu werden.</p>
+          <p>Ich nutze Human Design für mich, für meine drei Jungs und in meiner Arbeit. Für mich ist es kein Regelwerk, an das du dich halten musst, sondern eine Einladung, genauer hinzuschauen.</p><p>Du liest, spürst nach und merkst ziemlich schnell, was bei dir stimmt und was nicht. Genau dort wird es spannend, weil du dich selbst ein Stück besser verstehst.</p>
         </div>
         
       </div>
@@ -296,7 +385,7 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
     <div class="kopf">
       <span class="label">Die fünf Typen</span>
       <h2>Welcher Typ <em>bist du</em>?</h2>
-      <p>Human Design unterscheidet fünf Typen. Sie beschreiben, wie deine Energie arbeitet und wie du am besten mit der Welt in Kontakt gehst.</p>
+      <p>Human Design unterscheidet fünf Typen. Jeder Typ beschreibt, wie deine Energie arbeitet und wie du am besten mit anderen Menschen in Kontakt gehst.</p>
     </div>
     <div class="typen">
       <div class="typ glas"><div class="kreis"></div><span class="anteil">ca. 9 %</span><h3>Manifestor</h3><p>Bringt Dinge ins Rollen und braucht die Freiheit, einfach loszulegen.</p></div>
@@ -305,7 +394,7 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
       <div class="typ glas"><div class="kreis"></div><span class="anteil">ca. 20 %</span><h3>Projektor</h3><p>Sieht andere ganz tief und leitet sie, wenn er eingeladen wird.</p></div>
       <div class="typ glas"><div class="kreis"></div><span class="anteil">ca. 1 %</span><h3>Reflektor</h3><p>Spiegelt sein Umfeld und braucht Zeit für große Entscheidungen.</p></div>
     </div>
-    <p class="typen-cta">Und dein Kind? Oft ist es ein ganz anderer Typ als du, und genau da beginnt das Verstehen.</p>
+    <p class="typen-cta">Und dein Kind ist vielleicht ein ganz anderer Typ als du. Wenn du das weißt, siehst du vieles in eurem Alltag mit anderen Augen.</p>
   </div>
 </section>
 <section>
@@ -313,19 +402,39 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
     <div class="kopf">
       <span class="label">Was in deinem Reading steckt</span>
       <h2>Ein echtes <em>Buch</em> über dich.</h2>
-      <p>Ohne Fachchinesisch, mit kleinen Aufgaben für deinen Alltag und zum immer wieder Nachlesen.</p>
+      <p>Dein Reading ist ohne Fachchinesisch geschrieben, sodass du alles ohne Vorwissen verstehst. Zu jedem Kapitel gibt es eine kleine Aufgabe für deinen Alltag, Fragen zum Nachspüren und einen Satz für dich, den du dir aufschreiben kannst.</p>
     </div>
+    <div class="buch-reihe">
+    <img src="assets/anne-mit-buch.jpg" alt="Anne Siebenkees mit einem Reading Book">
     <div class="inhalt">
-      <div class="punkt glas"><h4>Typ &amp; Strategie</h4><p>Wie deine Energie fließt und wie du durchs Leben gehst, ohne dich ständig zu erschöpfen.</p></div>
+      <div class="punkt glas"><h4>Typ &amp; Strategie</h4><p>Wie deine Energie fließt und wie du durch deine Tage gehen kannst, ohne dich ständig zu erschöpfen.</p></div>
       <div class="punkt glas"><h4>Innere Autorität</h4><p>Wo in deinem Körper deine Entscheidungen entstehen, und warum dein Kopf dafür nicht immer der beste Ort ist.</p></div>
       <div class="punkt glas"><h4>Profil</h4><p>Die Rolle, in der du dich zu Hause fühlst, und wie andere dich wahrnehmen.</p></div>
       <div class="punkt glas"><h4>Zentren &amp; Kanäle</h4><p>Was beständig in dir angelegt ist und wo du besonders feinfühlig für Stimmungen bist.</p></div>
       <div class="punkt glas"><h4>Was du übernommen hast</h4><p>Was du von anderen aufgenommen hast, obwohl es nie deins war, und wie du es wieder ablegst.</p></div>
-      <div class="punkt glas"><h4>Alltag, Beruf &amp; Beziehung</h4><p>Wie du dein Design ganz praktisch lebst, Tag für Tag.</p></div>
+      <div class="punkt glas"><h4>Alltag, Beruf &amp; Beziehung</h4><p>Was dein Design für deinen Alltag bedeutet, für deine Arbeit und für deine Beziehungen.</p></div>
       <div class="punkt glas"><h4>Dein Körper</h4><p>Ernährung, Bewegung und Schlaf, passend zu deinem Design.</p></div>
       <div class="punkt glas"><h4>Numerologie</h4><p>Lebenszahl und Lebensphasen als zweite Landkarte über dich.</p></div>
       <div class="punkt glas"><h4>Heilsteine</h4><p>Welche Steine zu deinem Design passen und dich im Alltag begleiten können.</p></div>
     </div>
+    </div></div>
+  </div>
+</section>
+
+<section class="aila-sek">
+  <div class="wrap aila-reihe">
+    <div>
+      <span class="label">So ist dein Reading aufgebaut</span>
+      <h2>Ein Kapitel nach <em>dem anderen</em>.</h2>
+      <p>Jedes Kapitel folgt dem AILA-Weg. Du kommst zuerst in deinem Alltag an und schaust, wo dir das Thema gerade begegnet. Dann geht es darum, was dahintersteckt und was es mit dir zu tun hat. Danach schauen wir uns beide Seiten an, das, was dir Kraft gibt, und das, was dich ausbremst, ohne dich dafür zu bewerten. Am Ende bekommst du eine kleine Aufgabe, ein paar Fragen zum Nachspüren und einen Satz, den du dir aufschreiben kannst.</p>
+      <p>Deshalb ist dein Reading nichts, was du an einem Abend durchliest. Am besten nimmst du dir ein Kapitel, lässt es ein paar Tage in dir arbeiten und kommst dann wieder. Vieles wird dich sofort berühren, und manches verstehst du erst nach ein paar Wochen, wenn du es in deinem Alltag erlebt hast.</p>
+    </div>
+    <ol class="aila-liste">
+      <li><span>A</span>Ankommen</li>
+      <li><span>I</span>Intention</li>
+      <li><span>L</span>Love Perspective</li>
+      <li><span>A</span>Action Step</li>
+    </ol>
   </div>
 </section>
 
@@ -334,7 +443,7 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
     <div class="kopf">
       <span class="label">Deine Readings</span>
       <h2>Wähle dein <em>Reading</em>.</h2>
-      <p>Für dich, für dein Kind oder für eure ganze Familie. Du kannst mehreres auswählen und zusammen bestellen.</p>
+      <p>Du kannst ein Reading für dich, für dein Kind oder für eure ganze Familie wählen, und du kannst auch mehreres zusammen bestellen.</p>
     </div>
     <div class="readings">
       <div class="reading glas">
@@ -387,9 +496,10 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
       </div>
     </div>
 
+    <div class="familie-bild"><img src="assets/anne-jungs-hand-in-hand.jpg" alt="Anne Siebenkees Hand in Hand mit zwei ihrer Söhne"></div>
     <div class="pakete glas">
       <h3>Pakete für die <em>ganze Familie</em></h3>
-      <p>Jedes Paket mit Familien-Reading: eure Readings nebeneinander, wo es reibt, wo ihr euch Kraft gebt und wer was braucht.</p>
+      <p>In jedem Paket ist das Familien-Reading enthalten. Darin lege ich eure Readings nebeneinander und schaue, wo es bei euch reibt, wo ihr euch Kraft gebt und was jeder von euch braucht.</p>
       <div class="paket"><h4>Mama + 1 Kind</h4><span class="was">Reading für dich · Kinder-Reading · Familien-Reading</span><span class="pp"><s>307 €</s>279 €</span><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/61048860836185:1">Paket sichern</a></div>
       <div class="paket"><h4>Mama + 2 Kinder</h4><span class="was">Reading für dich · 2 Kinder-Readings · Familien-Reading</span><span class="pp"><s>386 €</s>349 €</span><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/60136466055513:1">Paket sichern</a></div>
       <div class="paket"><h4>Mama + 3 Kinder</h4><span class="was">Reading für dich · 3 Kinder-Readings · Familien-Reading</span><span class="pp"><s>465 €</s>399 €</span><a class="knopf klein" href="https://siebenkaesehoch.myshopify.com/cart/60136466121049:1">Paket sichern</a></div>
@@ -422,7 +532,7 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
       <div class="links">
         <span class="label">Deep Dive · Zubuchung zu deinem Reading</span>
         <h2>Deine <em>Lebensaufgabe</em>.</h2>
-        <p>Der eigentliche Deep Dive: Wir gehen in die Tiefe deines Lebensthemas, des Inkarnationskreuzes in deinem Chart, und schauen, wofür du hier bist, wie du am besten arbeitest und welches Business zu dir passt. Danach sprechen wir persönlich darüber.</p><p style="margin-top:12px">Er baut auf deinem Reading für dich auf: Erst buchst du dein Reading, dann nimmst du den Deep Dive dazu.</p>
+        <p>Im Deep Dive gehen wir in die Tiefe deines Lebensthemas, das in deinem Chart als Inkarnationskreuz steht. Wir schauen gemeinsam, wofür du hier bist, wie du am besten arbeitest und welche Art von Arbeit zu dir passt, und danach sprechen wir persönlich darüber.</p><p style="margin-top:12px">Er baut auf deinem Reading für dich auf: Erst buchst du dein Reading, dann nimmst du den Deep Dive dazu.</p>
         <div class="gp">149 €</div>
         <div class="klein">baut auf deinem Reading für dich auf · Gespräch 45 Minuten</div>
         <a class="knopf hell" href="https://siebenkaesehoch.myshopify.com/cart/60136465563993:1">Deep Dive dazubuchen <span class="pfeil">→</span></a>
@@ -454,13 +564,13 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
 
 <section>
   <div class="wrap ich">
-    <img src="assets/anne-mit-jungs.jpg" alt="Anne Siebenkees mit ihren drei Söhnen">
+    <img src="assets/anne-portrait-nah.jpg" alt="Anne Siebenkees">
     <div>
       <span class="label">Über mich</span>
       <h2>Hi, ich bin <em>Anne</em>.</h2>
-      <p>Ich bin Mama von drei Jungs, und Human Design hat meinen Blick auf mich und auf jedes meiner Kinder verändert. Es nimmt so viel Druck heraus, wenn wir verstehen, wie wir und unsere Kinder gestrickt sind.</p>
-      <p>Jedes Reading erstelle ich mit viel Sorgfalt für dich. Mein Wunsch ist, dass du dich danach nicht analysiert fühlst, sondern gesehen, und ermutigt, deinen eigenen Weg klarer zu gehen.</p>
-      <a class="verweis" href="https://annesiebenkees-ai.github.io/mentoring/">Du willst Human Design als ersten Schritt nutzen, um dir ein Business aufzubauen, das wirklich zu dir passt? Dann schau dir mein Business-Mentoring an, und lass uns sprechen →</a>
+      <p>Ich bin Mama von drei Jungs, und Human Design hat meinen Blick auf mich und auf jedes meiner Kinder verändert. Es nimmt so viel Druck heraus, wenn du verstehst, warum du und deine Kinder so seid, wie ihr seid, und dass daran nichts falsch ist.</p>
+      <p>Jedes Reading schreibe ich mit viel Sorgfalt für dich. Mein Wunsch ist, dass du dich danach nicht analysiert fühlst, sondern gesehen, und dass du deinen eigenen Weg ein Stück klarer vor dir siehst.</p>
+      <a class="verweis" href="https://annesiebenkees-ai.github.io/mentoring/">Wenn du Human Design als ersten Schritt nutzen möchtest, um dir etwas Eigenes aufzubauen, dann schau dir gern mein Business-Mentoring an →</a>
     </div>
   </div>
 </section>
@@ -480,8 +590,8 @@ h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;color:var(--braun-mitte
 <section>
   <div class="wrap">
     <div class="schluss">
-      <h2>Lerne dich auf einer <em>neuen Ebene</em> kennen.</h2>
-      <p>Dein persönliches Reading ist eine Landkarte zurück zu dir, zum immer wieder Nachlesen.</p>
+      <h2>Nimm dir Zeit <em>für dich</em>.</h2>
+      <p>Dein Reading ist ein Buch, das du immer wieder aufschlagen kannst, und oft entdeckst du beim zweiten oder dritten Lesen noch etwas Neues über dich.</p>
       <a class="knopf hell" href="#pakete">Dein Reading sichern <span class="pfeil">→</span></a>
     </div>
   </div>
